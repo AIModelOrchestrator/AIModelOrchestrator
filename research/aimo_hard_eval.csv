@@ -1,0 +1,146 @@
+id,query,answer,category,difficulty
+hard-001,What is 7919 × 6841? Give only the integer.,54173879,arithmetic,hard
+hard-002,What is 48271 × 9973? Give only the integer.,481406683,arithmetic,hard
+hard-003,What is 123456 × 7890? Give only the integer.,974067840,arithmetic,hard
+hard-004,What is 86413 × 52907? Give only the integer.,4571852591,arithmetic,hard
+hard-005,What is 31337 × 27183? Give only the integer.,851833671,arithmetic,hard
+hard-006,What is 98765 × 43210? Give only the integer.,4267635650,arithmetic,hard
+hard-007,What is 2^64 mod 1000007?,919788,arithmetic,hard
+hard-008,What is 7^222 mod 13?,12,arithmetic,medium
+hard-009,What is 3^200 mod 1000?,1,arithmetic,hard
+hard-010,What is the sum of the digits of 2^100?,115,arithmetic,hard
+hard-011,How many digits does 2^200 have?,61,arithmetic,hard
+hard-012,What is the last digit of 7^2026?,9,arithmetic,medium
+hard-013,What is 99999 × 99999?,9999800001,arithmetic,hard
+hard-014,What is 1000003 × 999983?,999985999949,arithmetic,hard
+hard-015,What is 12345678 mod 97?,3,arithmetic,medium
+hard-016,How many prime numbers are less than 1000?,168,number_theory,hard
+hard-017,What is the 100th prime number?,541,number_theory,hard
+hard-018,What is the sum of all prime numbers below 100?,1060,number_theory,medium
+hard-019,What is Euler's totient φ(360)?,96,number_theory,hard
+hard-020,"What is the least common multiple of 84, 90 and 126?",1260,number_theory,medium
+hard-021,What is the greatest common divisor of 123456789 and 987654321?,9,number_theory,hard
+hard-022,What is the smallest positive integer divisible by every integer from 1 to 20?,232792560,number_theory,hard
+hard-023,How many positive divisors does 5040 have?,60,number_theory,medium
+hard-024,What is the sum of all positive divisors of 360?,1170,number_theory,medium
+hard-025,What is the smallest prime greater than 10000?,10007,number_theory,hard
+hard-026,How many integers from 1 to 1000 are divisible by 3 or 5 but not by 15?,3003,number_theory,hard
+hard-027,How many trailing zeros does 100! have?,24,number_theory,medium
+hard-028,"What is C(30, 12)?",86493225,combinatorics,hard
+hard-029,How many distinct arrangements are there of the letters in MISSISSIPPI?,34650,combinatorics,medium
+hard-030,How many derangements (permutations with no fixed point) of 7 elements are there?,1854,combinatorics,hard
+hard-031,"What is the 10th Catalan number, counting from C0 = 1 (so C1 = 1, C2 = 2, C3 = 5)?",16796,combinatorics,hard
+hard-032,How many ways are there to place 5 identical balls into 3 distinct boxes (boxes may be empty)?,21,combinatorics,medium
+hard-033,"How many lattice paths go from (0,0) to (6,6) using only right and up steps and never go above the line y = x?",132,combinatorics,hard
+hard-034,How many 5-digit numbers (no leading zero) have all digits distinct?,27216,combinatorics,medium
+hard-035,Two fair dice are rolled. What is the probability that the sum is a prime number? Give a simplified fraction.,5/12,probability,medium
+hard-036,Five cards are drawn from a standard 52-card deck. What is the probability of getting exactly a full house? Give a simplified fraction.,6/4165,probability,hard
+hard-037,A fair coin is flipped 10 times. What is the probability of exactly 4 heads? Give a simplified fraction.,105/512,probability,medium
+hard-038,"Three people are each assigned a random day of the week (7 equally likely days, independently). What is the probability that all three days are different? Give a simplified fraction.",30/49,probability,medium
+hard-039,"From a group of 6 men and 4 women, a committee of 4 is chosen at random. What is the probability it has exactly 2 women? Give a simplified fraction.",3/7,probability,hard
+hard-040,What is the expected value of the maximum of two fair six-sided dice rolls? Give a simplified fraction.,161/36,probability,hard
+hard-041,"What exact output does this Python 3 code print? Answer with only the output.
+print(sum(i*i for i in range(1, 11)))",385,python_output,medium
+hard-042,"What exact output does this Python 3 code print? Answer with only the output.
+print(len(set('mississippi')))",4,python_output,easy
+hard-043,"What exact output does this Python 3 code print? Answer with only the output.
+print([1,2,3][::-1][1])",2,python_output,easy
+hard-044,"What exact output does this Python 3 code print? Answer with only the output.
+a=[3,1,2]; b=a; b.sort(); print(a)","[1, 2, 3]",python_output,medium
+hard-045,"What exact output does this Python 3 code print? Answer with only the output.
+print(0.1+0.2==0.3)",False,python_output,medium
+hard-046,"What exact output does this Python 3 code print? Answer with only the output.
+print(round(2.5), round(3.5), round(-2.5))",2 4 -2,python_output,hard
+hard-047,"What exact output does this Python 3 code print? Answer with only the output.
+print(7//-2, -7//2, 7%-3)",-4 -4 -2,python_output,hard
+hard-048,"What exact output does this Python 3 code print? Answer with only the output.
+x=[1,2,3]; y=x[:]; y.append(4); print(len(x), len(y))",3 4,python_output,medium
+hard-049,"What exact output does this Python 3 code print? Answer with only the output.
+print('abc'*0=='')",True,python_output,medium
+hard-050,"What exact output does this Python 3 code print? Answer with only the output.
+print(list(range(10, 0, -3)))","[10, 7, 4, 1]",python_output,medium
+hard-051,"What exact output does this Python 3 code print? Answer with only the output.
+print(sum([0.1]*10)==1.0)",True,python_output,hard
+hard-052,"What exact output does this Python 3 code print? Answer with only the output.
+print('%d%%' % 50)",50%,python_output,medium
+hard-053,"What exact output does this Python 3 code print? Answer with only the output.
+print((lambda *a: len(a))(1, 2, 3))",3,python_output,medium
+hard-054,"What exact output does this Python 3 code print? Answer with only the output.
+print(max('apple', 'banana', key=len))",banana,python_output,medium
+hard-055,"What exact output does this Python 3 code print? Answer with only the output.
+print([i for i in range(20) if i % 3 == 0 and i % 2])","[3, 9, 15]",python_output,medium
+hard-056,"What exact output does this Python 3 code print? Answer with only the output.
+print(int('0b101', 2) if False else int('101', 2))",5,python_output,medium
+hard-057,"What exact output does this Python 3 code print? Answer with only the output.
+print(sorted([10, 9, 100, 1], key=str))","[1, 10, 100, 9]",python_output,hard
+hard-058,"What exact output does this Python 3 code print? Answer with only the output.
+print(''.join(sorted(set('hello'))))",ehlo,python_output,medium
+hard-059,"What exact output does this Python 3 code print? Answer with only the output.
+print(5 if [] else 6)",6,python_output,easy
+hard-060,"What exact output does this Python 3 code print? Answer with only the output.
+print(isinstance(True, int))",True,python_output,medium
+hard-061,"What exact output does this Python 3 code print? Answer with only the output.
+print(divmod(-17, 5))","(-4, 3)",python_output,hard
+hard-062,"What exact output does this Python 3 code print? Answer with only the output.
+print(len([x for x in 'a,b,,c'.split(',')]))",4,python_output,hard
+hard-063,"What exact output does this Python 3 code print? Answer with only the output.
+print(abs(-3) ** 2 % 5)",4,python_output,medium
+hard-064,"What exact output does this Python 3 code print? Answer with only the output.
+print(1 if 'a' in {'a': 0} else 2)",1,python_output,medium
+hard-065,"What exact output does this Python 3 code print? Answer with only the output.
+print(sum(range(1, 101)) % 7)",3,python_output,medium
+hard-066,"What exact output does this Python 3 code print? Answer with only the output.
+x=10
+def f():
+    return x
+x=20
+print(f())",20,python_output,medium
+hard-067,"What exact output does this Python 3 code print? Answer with only the output.
+def g(n, acc=[]):
+    acc.append(n)
+    return len(acc)
+print(g(1), g(2), g(3))",1 2 3,python_output,hard
+hard-068,"What exact output does this Python 3 code print? Answer with only the output.
+print(list(map(lambda t: t[0]*t[1], zip([1,2,3],[4,5,6]))))","[4, 10, 18]",python_output,medium
+hard-069,"What exact output does this Python 3 code print? Answer with only the output.
+print('Hello'.lower().count('l'))",2,python_output,easy
+hard-070,What is the length of the longest common subsequence of 'AGGTAB' and 'GXTXAYB'?,4,algorithms,medium
+hard-071,What is the length of the longest common subsequence of 'ABCBDAB' and 'BDCABA'?,4,algorithms,medium
+hard-072,What is the Levenshtein edit distance between 'kitten' and 'sitting'?,3,algorithms,medium
+hard-073,What is the Levenshtein edit distance between 'intention' and 'execution'?,5,algorithms,hard
+hard-074,What is the Levenshtein edit distance between 'saturday' and 'sunday'?,3,algorithms,medium
+hard-075,"How many inversions are in the array [8, 3, 5, 1, 9, 2, 7, 4, 6]? (An inversion is a pair i<j with a[i]>a[j].)",18,algorithms,hard
+hard-076,"How many swaps does bubble sort perform to sort [8, 3, 5, 1, 9, 2, 7, 4, 6] ascending?",18,algorithms,hard
+hard-077,"0/1 knapsack: weights [3, 4, 5, 9, 4], values [3, 4, 4, 10, 4], capacity 11. What is the maximum total value?",11,algorithms,hard
+hard-078,"In how many ways can you make 100 cents using pennies, nickels, dimes, quarters and half-dollars (order does not matter)?",292,algorithms,hard
+hard-079,"What is the 50th Fibonacci number, with F0 = 0 and F1 = 1?",12586269025,algorithms,medium
+hard-080,A binary tree has pre-order traversal A B D E C F and in-order traversal D B E A F C. What is its post-order traversal? Give letters separated by spaces.,D E B F C A,algorithms,hard
+hard-081,"Shortest path from S to E moving up/down/left/right through '.' cells ('#' is a wall), counted in steps. Grid rows: S.#..... | .##.###. | ....#... | .####.#. | ......#E. If unreachable, answer -1.",15,algorithms,hard
+hard-082,How many times does the letter 'r' appear in the word 'strawberry' (ignore case)?,3,strings,medium
+hard-083,How many times does the letter 'e' appear in the word 'bookkeeper' (ignore case)?,3,strings,medium
+hard-084,How many times does the letter 's' appear in the word 'Mississippi' (ignore case)?,4,strings,medium
+hard-085,How many times does the letter 'o' appear in the word 'onomatopoeia' (ignore case)?,4,strings,medium
+hard-086,How many times does the letter 's' appear in the word 'assassination' (ignore case)?,4,strings,medium
+hard-087,How many words are in this sentence: 'The quick brown fox jumps over the lazy dog twice'?,9,strings,easy
+hard-088,Reverse the string 'orchestration' and give only the result.,noitartsehcro,strings,medium
+hard-089,What is the ROT13 encoding of the word 'Gemini'? Give only the result.,Trzvav,strings,medium
+hard-090,What is the Caesar cipher (shift +3) of 'ZEBRA QUIZ'? Give only the result in uppercase.,CHEUD TXLC,strings,medium
+hard-091,How many palindromic numbers are there between 100 and 999 inclusive?,90,strings,medium
+hard-092,What is 1011010 in binary converted to decimal?,90,strings,easy
+hard-093,What is the hexadecimal value of decimal 48879? Give uppercase digits only.,BEEF,strings,medium
+hard-094,What is 0xFF + 0b1010 expressed in decimal?,265,strings,medium
+hard-095,On an island knights always tell the truth and knaves always lie. A says 'B is a knave.' B says 'We are both knights.' How many of A and B are knights?,1,logic,medium
+hard-096,Three missionaries and three cannibals must cross a river in a boat holding at most two people. Cannibals may never outnumber missionaries on either bank (when missionaries are present). What is the minimum number of boat crossings?,11,logic,hard
+hard-097,"You have jugs of capacity 8, 5 and 3 litres. The 8-litre jug starts full, the others empty. Each pour goes from one jug into another until the source is empty or the target is full. What is the minimum number of pours to get exactly 4 litres in the 8-litre jug and 4 litres in the 5-litre jug?",7,logic,hard
+hard-098,How many squares of any size are on a standard 8×8 chessboard?,204,logic,medium
+hard-099,"In a round-robin tournament of 12 teams where every pair plays exactly once, how many games are played?",66,logic,easy
+hard-100,A snail climbs 3 m up a 10 m well each day and slips back 2 m each night. On which day does it first reach the top?,8,logic,medium
+hard-101,What is the angle in degrees between the hour and minute hands at 7:20? Give the smaller angle as a number.,100,logic,hard
+hard-102,How many times in a 24-hour day do the hour and minute hands of a clock overlap?,22,logic,hard
+hard-103,"A tank fills in 6 hours with pipe A alone and in 9 hours with pipe B alone. A drain empties a full tank in 18 hours. With all three open, how many hours does an empty tank take to fill? Answer as a number.",4.5,word_problem,hard
+hard-104,"A loan of 10000 grows at 8% compound interest per year. What is the balance after 3 years, rounded to the nearest integer?",12597,word_problem,medium
+hard-105,Two trains 300 km apart travel toward each other at 70 km/h and 80 km/h. After how many hours do they meet?,2,word_problem,easy
+hard-106,A shirt is discounted 20% and then the discounted price is raised by 25%. The final price is what percent of the original? Answer as a number.,100,word_problem,medium
+hard-107,The average of five numbers is 18. When one number is removed the average of the remaining four is 16. What number was removed?,26,word_problem,medium
+hard-108,The sum of three consecutive even integers is 138. What is the largest of them?,48,word_problem,medium
+hard-109,In how many years will a sum of money double at 6% simple interest per year? Answer as a number rounded to two decimals.,16.67,word_problem,medium
