@@ -300,3 +300,32 @@ class ResponseCache(Base):
     output_tokens: Mapped[int | None] = mapped_column(Integer)
     latency_ms: Mapped[float | None] = mapped_column(Float)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=_now)
+
+class PasswordResetCode(Base):
+    """Stores hashed, time-limited password-reset OTPs. Never store the OTP itself."""
+
+    __tablename__ = "password_reset_codes"
+    __table_args__ = (
+        Index("ix_password_reset_user_created", "user_id", "created_at"),
+    )
+
+    id: Mapped[str] = mapped_column(String(36), primary_key=True, default=_uuid)
+    user_id: Mapped[str] = _user_fk()
+
+    # HMAC-SHA256 hash of the OTP, not the original OTP.
+    code_hash: Mapped[str] = mapped_column(String(64))
+
+    # OTP validity period.
+    expires_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), index=True
+    )
+
+    # Set this when the OTP is successfully used.
+    used_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
+    # Number of unsuccessful verification attempts.
+    attempts: Mapped[int] = mapped_column(Integer, default=0)
+
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=_now
+    )

@@ -27,6 +27,20 @@ class Settings(BaseSettings):
     server_keys_enabled: bool = False  # also use the GEMINI/OPENROUTER/GROQ keys above for every user
     ollama_enabled: bool = True
 
+        # Password recovery email (SMTP)
+    smtp_host: str | None = None
+    smtp_port: int = 587
+    smtp_username: str | None = None
+    smtp_password: SecretStr | None = None
+    smtp_from_email: str | None = None
+    smtp_from_name: str = "AI Model Orchestrator"
+    smtp_use_ssl: bool = False
+    smtp_starttls: bool = True
+
+    # Use a long random secret; keep it private and stable across restarts.
+    reset_otp_secret: SecretStr | None = None
+    reset_otp_ttl_minutes: int = 10
+
     cors_origins: str = "http://localhost:3000"
     provider_timeout_seconds: float = 60.0
     provider_max_retries: int = 2
