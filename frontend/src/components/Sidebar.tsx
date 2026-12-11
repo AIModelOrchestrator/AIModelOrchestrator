@@ -155,12 +155,7 @@ function SidebarBody() {
           />
         </div>
       </div>
-      <img
-  src="/aimo-logo.svg"
-  alt="AI Model Orchestrator"
-  width={28}
-  height={28}
-/>
+     
 
       <nav aria-label="Conversations" className="min-h-0 flex-1 overflow-y-auto px-3 pb-2" onClick={(e) => { if ((e.target as HTMLElement).closest("a")) closeOnMobile(); }}>
         {listError && <p className="px-2.5 py-2 text-xs text-err">{listError}</p>}
