@@ -1,0 +1,2045 @@
+id,query,answer,category,difficulty
+bbh-001,"The deadline is Jun 1, 2021, which is 2 days away from now. What is the date one year ago from today in MM/DD/YYYY?
+Options:
+(A) 05/09/2020
+(B) 05/30/2020
+(C) 05/30/1948
+(D) 10/30/2019
+(E) 05/20/2020
+(F) 06/02/2020
+Answer with only the option letter.",B,date_understanding,hard
+bbh-002,"Yesterday was 12/31/1929. Today could not be 12/32/1929 because December has only 31 days. What is the date today in MM/DD/YYYY?
+Options:
+(A) 01/08/1930
+(B) 01/06/1930
+(C) 01/01/1930
+(D) 12/31/1929
+(E) 10/01/1930
+(F) 02/27/1930
+Answer with only the option letter.",C,date_understanding,hard
+bbh-003,"2015 is coming in 36 hours. What is the date a month ago in MM/DD/YYYY?
+Options:
+(A) 03/07/2015
+(B) 11/28/2014
+(C) 11/23/2014
+(D) 12/20/2014
+(E) 12/05/2014
+(F) 11/29/2014
+Answer with only the option letter.",F,date_understanding,hard
+bbh-004,"Jane visits the bookstore on the 16th of each month starting from the October of 2009. It is her 5th visit to the bookstore today. What is the date tomorrow in MM/DD/YYYY?
+Options:
+(A) 02/14/2010
+(B) 02/17/2096
+(C) 02/17/2010
+(D) 11/17/2009
+(E) 02/16/2010
+(F) 02/26/2010
+Answer with only the option letter.",C,date_understanding,hard
+bbh-005,"Yesterday was April 30, 2021. What is the date 24 hours later in MM/DD/YYYY?
+Options:
+(A) 05/02/2020
+(B) 05/02/2000
+(C) 05/02/2021
+(D) 05/03/2021
+(E) 05/02/2022
+(F) 04/04/2021
+Answer with only the option letter.",C,date_understanding,hard
+bbh-006,"Yesterday, Jan 21, 2011, Jane ate 2 pizzas and 5 wings. What is the date one week ago from today in MM/DD/YYYY?
+Options:
+(A) 12/06/2010
+(B) 01/15/2011
+(C) 01/17/2011
+(D) 03/15/2011
+(E) 12/24/2010
+Answer with only the option letter.",B,date_understanding,hard
+bbh-007,"Jane got her job in 2016. Today is her 3-year work anniversary. She still remember that on Dec 2, her second day at work, she spilled coffee on her laptop. What is the date 10 days ago in MM/DD/YYYY?
+Options:
+(A) 11/21/2019
+(B) 11/20/2019
+(C) 03/21/2020
+(D) 11/21/2080
+(E) 02/21/2020
+(F) 11/22/2019
+Answer with only the option letter.",A,date_understanding,hard
+bbh-008,"Jane thought today is 3/11/2002, but today is in fact Mar 12, which is 1 day later. What is the date 10 days ago in MM/DD/YYYY?
+Options:
+(A) 03/16/2002
+(B) 02/23/2002
+(C) 03/02/2001
+(D) 03/02/2003
+(E) 11/25/2001
+(F) 03/02/2002
+Answer with only the option letter.",F,date_understanding,hard
+bbh-009,"May 6, 1992 is like yesterday to Jane, but that is actually ten years ago. What is the date yesterday in MM/DD/YYYY?
+Options:
+(A) 05/26/2002
+(B) 05/05/2001
+(C) 05/05/1902
+(D) 05/05/2084
+(E) 05/01/2002
+(F) 05/05/2002
+Answer with only the option letter.",F,date_understanding,hard
+bbh-010,"Today is the palindrome day of 2020, because the MMDDYYYY format of the date is the same backwards as forwards. What is the date one week from today in MM/DD/YYYY?
+Options:
+(A) 02/23/2020
+(B) 02/13/2020
+(C) 02/09/2095
+(D) 12/09/2020
+(E) 02/09/2020
+(F) 02/27/2020
+Answer with only the option letter.",E,date_understanding,hard
+bbh-011,"Today is Apr 10, 1985. Jane's appointment will be 3 days later. What is the date one week ago from today in MM/DD/YYYY?
+Options:
+(A) 05/13/1985
+(B) 04/03/1985
+(C) 03/10/1986
+(D) 04/01/1985
+(E) 04/13/1985
+(F) 04/12/1986
+Answer with only the option letter.",B,date_understanding,hard
+bbh-012,"Jane thought today is 3/11/2002, but today is in fact Mar 12, which is 1 day later. What is the date one week from today in MM/DD/YYYY?
+Options:
+(A) 05/13/2002
+(B) 03/20/2002
+(C) 03/19/2002
+(D) 11/19/2002
+(E) 03/26/2002
+Answer with only the option letter.",C,date_understanding,hard
+bbh-013,"In the US, Thanksgiving is on the fourth Thursday of November. Today is the US Thanksgiving of 2001. What is the date 24 hours later in MM/DD/YYYY?
+Options:
+(A) 12/01/2002
+(B) 11/24/2002
+(C) 06/23/2003
+(D) 05/23/2002
+(E) 11/23/2002
+Answer with only the option letter.",E,date_understanding,hard
+bbh-014,"Today is the last day of the first quarter of 2008. What is the date 24 hours later in MM/DD/YYYY?
+Options:
+(A) 04/01/2008
+(B) 01/17/2008
+(C) 03/31/2008
+(D) 04/01/2007
+(E) 04/01/2063
+(F) 03/22/2008
+Answer with only the option letter.",A,date_understanding,hard
+bbh-015,"Today is Sep 9, 1909. What is the date one week ago from today in MM/DD/YYYY?
+Options:
+(A) 09/02/1832
+(B) 05/02/1909
+(C) 09/02/1864
+(D) 09/02/1906
+(E) 09/02/1909
+(F) 08/19/1909
+Answer with only the option letter.",E,date_understanding,hard
+bbh-016,"Jane is celebrating the last day of Jan 2012. What is the date one week from today in MM/DD/YYYY?
+Options:
+(A) 03/16/2012
+(B) 02/01/2012
+(C) 01/31/2012
+(D) 02/06/2012
+(E) 02/07/2014
+(F) 02/07/2012
+Answer with only the option letter.",D,date_understanding,hard
+bbh-017,"Today is 3/5, and it is Jane's second time in the year 1973 to see a meteor shower. What is the date tomorrow in MM/DD/YYYY?
+Options:
+(A) 03/08/1983
+(B) 03/06/1973
+(C) 03/02/1973
+(D) 04/05/1973
+(E) 03/05/2007
+(F) 01/02/1973
+Answer with only the option letter.",B,date_understanding,hard
+bbh-018,"2015 is coming in 36 hours. What is the date yesterday in MM/DD/YYYY?
+Options:
+(A) 02/13/2015
+(B) 12/29/2014
+(C) 10/26/2014
+(D) 12/28/2014
+(E) 11/07/2014
+(F) 10/03/2014
+Answer with only the option letter.",D,date_understanding,hard
+bbh-019,"Yesterday, Jan 21, 2011, Jane ate 2 pizzas and 5 wings. What is the date one week from today in MM/DD/YYYY?
+Options:
+(A) 01/30/2011
+(B) 04/10/2011
+(C) 01/29/2011
+(D) 01/28/2011
+(E) 06/29/2010
+Answer with only the option letter.",C,date_understanding,hard
+bbh-020,"On May 9th, 2017 Jane bought 40 eggs. She ate one per day. Today she ran out of eggs. What is the date one week from today in MM/DD/YYYY?
+Options:
+(A) 06/25/1964
+(B) 05/25/2018
+(C) 06/24/2017
+(D) 06/25/2063
+(E) 06/25/2017
+(F) 07/25/2017
+Answer with only the option letter.",E,date_understanding,hard
+bbh-021,"In the US, Thanksgiving is on the fourth Thursday of November. Today is the US Thanksgiving of 2001. What is the date tomorrow in MM/DD/YYYY?
+Options:
+(A) 11/09/2002
+(B) 12/07/2002
+(C) 11/23/2002
+(D) 06/23/2002
+(E) 10/15/2002
+(F) 08/29/2002
+Answer with only the option letter.",C,date_understanding,hard
+bbh-022,"Yesterday was April 30, 2021. What is the date one week from today in MM/DD/YYYY?
+Options:
+(A) 05/10/2021
+(B) 03/13/2021
+(C) 04/10/2021
+(D) 04/27/2021
+(E) 05/09/2021
+(F) 05/08/2021
+Answer with only the option letter.",F,date_understanding,hard
+bbh-023,"Yesterday was April 30, 2021. What is the date tomorrow in MM/DD/YYYY?
+Options:
+(A) 04/29/2021
+(B) 05/02/2021
+(C) 04/11/2021
+(D) 05/01/2021
+(E) 03/14/2021
+(F) 05/02/1960
+Answer with only the option letter.",B,date_understanding,hard
+bbh-024,"May 6, 1992 is like yesterday to Jane, but that is actually ten years ago. What is the date one week ago from today in MM/DD/YYYY?
+Options:
+(A) 04/29/2002
+(B) 04/24/2002
+(C) 04/19/2002
+(D) 04/28/2002
+(E) 02/13/2002
+(F) 05/20/2002
+Answer with only the option letter.",A,date_understanding,hard
+bbh-025,"Today's meeting is rescheduled to 11 am tomorrow, 10/16/1924. What is the date today in MM/DD/YYYY?
+Options:
+(A) 10/15/1924
+(B) 10/15/1835
+(C) 10/14/1924
+(D) 10/29/1924
+(E) 09/17/1924
+Answer with only the option letter.",A,date_understanding,hard
+bbh-026,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. In an antique car show, there are five vehicles: a convertible, a bus, a minivan, a truck, and a sedan. The convertible is newer than the truck. The minivan is the newest. The bus is the third-newest. The truck is newer than the sedan.
+Options:
+(A) The convertible is the third-newest
+(B) The bus is the third-newest
+(C) The minivan is the third-newest
+(D) The truck is the third-newest
+(E) The sedan is the third-newest
+Answer with only the option letter.",B,logical_deduction_five_objects,hard
+bbh-027,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a shelf, there are five books: a blue book, a red book, a purple book, a gray book, and a white book. The white book is to the right of the gray book. The blue book is the leftmost. The red book is to the left of the gray book. The red book is the third from the left.
+Options:
+(A) The blue book is the leftmost
+(B) The red book is the leftmost
+(C) The purple book is the leftmost
+(D) The gray book is the leftmost
+(E) The white book is the leftmost
+Answer with only the option letter.",A,logical_deduction_five_objects,hard
+bbh-028,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a shelf, there are five books: a black book, a purple book, a yellow book, an orange book, and a red book. The yellow book is the rightmost. The black book is to the left of the orange book. The orange book is to the left of the purple book. The black book is the second from the left.
+Options:
+(A) The black book is the rightmost
+(B) The purple book is the rightmost
+(C) The yellow book is the rightmost
+(D) The orange book is the rightmost
+(E) The red book is the rightmost
+Answer with only the option letter.",C,logical_deduction_five_objects,hard
+bbh-029,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a branch, there are five birds: a quail, an owl, a raven, a falcon, and a robin. The owl is the leftmost. The robin is to the left of the raven. The quail is the rightmost. The raven is the third from the left.
+Options:
+(A) The quail is the rightmost
+(B) The owl is the rightmost
+(C) The raven is the rightmost
+(D) The falcon is the rightmost
+(E) The robin is the rightmost
+Answer with only the option letter.",A,logical_deduction_five_objects,hard
+bbh-030,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a branch, there are five birds: a raven, an owl, a cardinal, a hummingbird, and a robin. The cardinal is the rightmost. The raven is to the left of the owl. The robin is to the right of the hummingbird. The hummingbird is the third from the left.
+Options:
+(A) The raven is the second from the left
+(B) The owl is the second from the left
+(C) The cardinal is the second from the left
+(D) The hummingbird is the second from the left
+(E) The robin is the second from the left
+Answer with only the option letter.",B,logical_deduction_five_objects,hard
+bbh-031,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. A fruit stand sells five fruits: mangoes, cantaloupes, plums, oranges, and watermelons. The oranges are more expensive than the watermelons. The watermelons are the second-cheapest. The plums are less expensive than the cantaloupes. The plums are the second-most expensive.
+Options:
+(A) The mangoes are the third-most expensive
+(B) The cantaloupes are the third-most expensive
+(C) The plums are the third-most expensive
+(D) The oranges are the third-most expensive
+(E) The watermelons are the third-most expensive
+Answer with only the option letter.",D,logical_deduction_five_objects,hard
+bbh-032,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a shelf, there are five books: a gray book, a red book, a purple book, a blue book, and a black book. The red book is to the right of the gray book. The black book is to the left of the blue book. The blue book is to the left of the gray book. The purple book is the second from the right.
+Options:
+(A) The gray book is the third from the left
+(B) The red book is the third from the left
+(C) The purple book is the third from the left
+(D) The blue book is the third from the left
+(E) The black book is the third from the left
+Answer with only the option letter.",A,logical_deduction_five_objects,hard
+bbh-033,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. In an antique car show, there are five vehicles: a truck, a station wagon, a motorcyle, a limousine, and a hatchback. The motorcyle is the second-newest. The truck is newer than the limousine. The motorcyle is older than the station wagon. The limousine is newer than the hatchback.
+Options:
+(A) The truck is the second-newest
+(B) The station wagon is the second-newest
+(C) The motorcyle is the second-newest
+(D) The limousine is the second-newest
+(E) The hatchback is the second-newest
+Answer with only the option letter.",C,logical_deduction_five_objects,hard
+bbh-034,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a branch, there are five birds: an owl, a cardinal, a robin, a hummingbird, and a crow. The hummingbird is to the left of the owl. The hummingbird is to the right of the cardinal. The crow is to the left of the robin. The owl is to the left of the crow.
+Options:
+(A) The owl is the second from the left
+(B) The cardinal is the second from the left
+(C) The robin is the second from the left
+(D) The hummingbird is the second from the left
+(E) The crow is the second from the left
+Answer with only the option letter.",D,logical_deduction_five_objects,hard
+bbh-035,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a shelf, there are five books: a blue book, a purple book, a yellow book, a black book, and a green book. The purple book is the third from the left. The yellow book is to the left of the black book. The green book is to the left of the purple book. The blue book is to the left of the green book.
+Options:
+(A) The blue book is the leftmost
+(B) The purple book is the leftmost
+(C) The yellow book is the leftmost
+(D) The black book is the leftmost
+(E) The green book is the leftmost
+Answer with only the option letter.",A,logical_deduction_five_objects,hard
+bbh-036,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. In a golf tournament, there were five golfers: Ada, Eli, Amy, Joe, and Mel. Ada finished above Eli. Amy finished below Mel. Ada finished second. Mel finished below Eli.
+Options:
+(A) Ada finished third
+(B) Eli finished third
+(C) Amy finished third
+(D) Joe finished third
+(E) Mel finished third
+Answer with only the option letter.",B,logical_deduction_five_objects,hard
+bbh-037,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. A fruit stand sells five fruits: loquats, pears, watermelons, kiwis, and plums. The loquats are the third-most expensive. The loquats are more expensive than the watermelons. The plums are less expensive than the watermelons. The kiwis are more expensive than the pears.
+Options:
+(A) The loquats are the third-most expensive
+(B) The pears are the third-most expensive
+(C) The watermelons are the third-most expensive
+(D) The kiwis are the third-most expensive
+(E) The plums are the third-most expensive
+Answer with only the option letter.",A,logical_deduction_five_objects,hard
+bbh-038,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. In a golf tournament, there were five golfers: Amy, Eve, Mel, Mya, and Rob. Eve finished last. Rob finished above Mel. Amy finished above Rob. Mya finished third.
+Options:
+(A) Amy finished second-to-last
+(B) Eve finished second-to-last
+(C) Mel finished second-to-last
+(D) Mya finished second-to-last
+(E) Rob finished second-to-last
+Answer with only the option letter.",C,logical_deduction_five_objects,hard
+bbh-039,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a shelf, there are five books: a black book, a purple book, a yellow book, an orange book, and a red book. The yellow book is the rightmost. The black book is to the left of the orange book. The orange book is to the left of the purple book. The black book is the second from the left.
+Options:
+(A) The black book is the second from the right
+(B) The purple book is the second from the right
+(C) The yellow book is the second from the right
+(D) The orange book is the second from the right
+(E) The red book is the second from the right
+Answer with only the option letter.",B,logical_deduction_five_objects,hard
+bbh-040,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a shelf, there are five books: a green book, a blue book, a white book, a purple book, and a yellow book. The blue book is to the right of the yellow book. The white book is to the left of the yellow book. The blue book is the second from the right. The purple book is the second from the left.
+Options:
+(A) The green book is the rightmost
+(B) The blue book is the rightmost
+(C) The white book is the rightmost
+(D) The purple book is the rightmost
+(E) The yellow book is the rightmost
+Answer with only the option letter.",A,logical_deduction_five_objects,hard
+bbh-041,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a branch, there are five birds: an owl, a hummingbird, a crow, a hawk, and a robin. The hawk is to the right of the owl. The hummingbird is to the right of the hawk. The crow is the second from the right. The robin is the second from the left.
+Options:
+(A) The owl is the leftmost
+(B) The hummingbird is the leftmost
+(C) The crow is the leftmost
+(D) The hawk is the leftmost
+(E) The robin is the leftmost
+Answer with only the option letter.",A,logical_deduction_five_objects,hard
+bbh-042,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a shelf, there are five books: a yellow book, a green book, a gray book, a blue book, and an orange book. The gray book is to the left of the green book. The gray book is the second from the right. The yellow book is to the right of the orange book. The blue book is the second from the left.
+Options:
+(A) The yellow book is the second from the right
+(B) The green book is the second from the right
+(C) The gray book is the second from the right
+(D) The blue book is the second from the right
+(E) The orange book is the second from the right
+Answer with only the option letter.",C,logical_deduction_five_objects,hard
+bbh-043,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. In an antique car show, there are five vehicles: a convertible, a bus, a minivan, a truck, and a sedan. The convertible is newer than the truck. The minivan is the newest. The bus is the third-newest. The truck is newer than the sedan.
+Options:
+(A) The convertible is the second-oldest
+(B) The bus is the second-oldest
+(C) The minivan is the second-oldest
+(D) The truck is the second-oldest
+(E) The sedan is the second-oldest
+Answer with only the option letter.",D,logical_deduction_five_objects,hard
+bbh-044,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a shelf, there are five books: a blue book, a purple book, a yellow book, a red book, and a gray book. The yellow book is to the right of the gray book. The purple book is to the left of the gray book. The red book is to the right of the blue book. The purple book is the third from the left.
+Options:
+(A) The blue book is the third from the left
+(B) The purple book is the third from the left
+(C) The yellow book is the third from the left
+(D) The red book is the third from the left
+(E) The gray book is the third from the left
+Answer with only the option letter.",B,logical_deduction_five_objects,hard
+bbh-045,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. In a golf tournament, there were five golfers: Ana, Amy, Dan, Mya, and Eve. Ana finished below Mya. Dan finished above Amy. Mya finished second-to-last. Eve finished below Amy.
+Options:
+(A) Ana finished second-to-last
+(B) Amy finished second-to-last
+(C) Dan finished second-to-last
+(D) Mya finished second-to-last
+(E) Eve finished second-to-last
+Answer with only the option letter.",D,logical_deduction_five_objects,hard
+bbh-046,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a shelf, there are five books: a blue book, a purple book, a yellow book, a red book, and a gray book. The yellow book is to the right of the gray book. The purple book is to the left of the gray book. The red book is to the right of the blue book. The purple book is the third from the left.
+Options:
+(A) The blue book is the rightmost
+(B) The purple book is the rightmost
+(C) The yellow book is the rightmost
+(D) The red book is the rightmost
+(E) The gray book is the rightmost
+Answer with only the option letter.",C,logical_deduction_five_objects,hard
+bbh-047,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. On a branch, there are five birds: a blue jay, a robin, a cardinal, a hawk, and a falcon. The blue jay is the rightmost. The robin is to the right of the falcon. The cardinal is to the left of the hawk. The falcon is to the right of the hawk.
+Options:
+(A) The blue jay is the leftmost
+(B) The robin is the leftmost
+(C) The cardinal is the leftmost
+(D) The hawk is the leftmost
+(E) The falcon is the leftmost
+Answer with only the option letter.",C,logical_deduction_five_objects,hard
+bbh-048,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. A fruit stand sells five fruits: watermelons, oranges, loquats, plums, and kiwis. The plums are less expensive than the kiwis. The plums are more expensive than the watermelons. The loquats are more expensive than the kiwis. The oranges are the most expensive.
+Options:
+(A) The watermelons are the cheapest
+(B) The oranges are the cheapest
+(C) The loquats are the cheapest
+(D) The plums are the cheapest
+(E) The kiwis are the cheapest
+Answer with only the option letter.",A,logical_deduction_five_objects,hard
+bbh-049,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. In an antique car show, there are five vehicles: a convertible, a truck, a bus, a sedan, and a motorcyle. The bus is newer than the truck. The truck is newer than the convertible. The sedan is the second-oldest. The motorcyle is newer than the bus.
+Options:
+(A) The convertible is the second-newest
+(B) The truck is the second-newest
+(C) The bus is the second-newest
+(D) The sedan is the second-newest
+(E) The motorcyle is the second-newest
+Answer with only the option letter.",C,logical_deduction_five_objects,hard
+bbh-050,"The following paragraphs each describe a set of five objects arranged in a fixed order. The statements are logically consistent within each paragraph. In an antique car show, there are five vehicles: a sedan, a convertible, a station wagon, a bus, and a motorcyle. The sedan is the second-newest. The station wagon is newer than the convertible. The sedan is older than the motorcyle. The bus is the oldest.
+Options:
+(A) The sedan is the newest
+(B) The convertible is the newest
+(C) The station wagon is the newest
+(D) The bus is the newest
+(E) The motorcyle is the newest
+Answer with only the option letter.",E,logical_deduction_five_objects,hard
+bbh-051,"Alice, Bob, Claire, Dave, and Eve are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing striker, Bob is playing right winger, Claire is playing goalkeeper, Dave is playing left winger, and Eve is playing left midfielder.
+As the game progresses, pairs of players occasionally swap positions. First, Dave and Bob trade positions. Then, Alice and Bob trade positions. Then, Eve and Dave trade positions. Then, Bob and Dave trade positions. Finally, Claire and Alice trade positions. At the end of the match, Claire is playing
+Options:
+(A) striker
+(B) right winger
+(C) goalkeeper
+(D) left winger
+(E) left midfielder
+Answer with only the option letter.",D,tracking_shuffled_objects_five_objects,hard
+bbh-052,"Alice, Bob, Claire, Dave, and Eve are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right winger, Bob is playing left midfielder, Claire is playing right midfielder, Dave is playing striker, and Eve is playing fullback.
+As the game progresses, pairs of players occasionally swap positions. First, Eve and Claire trade positions. Then, Dave and Bob trade positions. Then, Eve and Dave trade positions. Then, Alice and Claire trade positions. Finally, Bob and Eve trade positions. At the end of the match, Eve is playing
+Options:
+(A) right winger
+(B) left midfielder
+(C) right midfielder
+(D) striker
+(E) fullback
+Answer with only the option letter.",D,tracking_shuffled_objects_five_objects,hard
+bbh-053,"Alice, Bob, Claire, Dave, and Eve are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Helga, Bob is dancing with Karl, Claire is dancing with Izzi, Dave is dancing with Sam, and Eve is dancing with Melissa.
+Throughout the song, the dancers often trade partners. First, Bob and Alice switch partners. Then, Bob and Claire switch partners. Then, Dave and Claire switch partners. Then, Eve and Dave switch partners. Finally, Bob and Alice switch partners. At the end of the dance, Eve is dancing with
+Options:
+(A) Helga
+(B) Karl
+(C) Izzi
+(D) Sam
+(E) Melissa
+Answer with only the option letter.",A,tracking_shuffled_objects_five_objects,hard
+bbh-054,"Alice, Bob, Claire, Dave, and Eve are playing a game. At the start of the game, they are each holding a ball: Alice has a black ball, Bob has a blue ball, Claire has a orange ball, Dave has a pink ball, and Eve has a white ball.
+As the game progresses, pairs of players trade balls. First, Eve and Bob swap balls. Then, Dave and Bob swap balls. Then, Dave and Alice swap balls. Then, Eve and Claire swap balls. Finally, Claire and Alice swap balls. At the end of the game, Eve has the
+Options:
+(A) black ball
+(B) blue ball
+(C) orange ball
+(D) pink ball
+(E) white ball
+Answer with only the option letter.",C,tracking_shuffled_objects_five_objects,hard
+bbh-055,"Alice, Bob, Claire, Dave, and Eve are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Great Gatsby, Bob gets Frankenstein, Claire gets The Pearl, Dave gets Catch-22, and Eve gets Ulysses.
+As the semester proceeds, they start trading around the new books. First, Claire and Dave swap books. Then, Bob and Alice swap books. Then, Dave and Alice swap books. Then, Bob and Claire swap books. Finally, Dave and Eve swap books. At the end of the semester, Eve has
+Options:
+(A) The Great Gatsby
+(B) Frankenstein
+(C) The Pearl
+(D) Catch-22
+(E) Ulysses
+Answer with only the option letter.",B,tracking_shuffled_objects_five_objects,hard
+bbh-056,"Alice, Bob, Claire, Dave, and Eve are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Great Gatsby, Bob gets Frankenstein, Claire gets Moby Dick, Dave gets The Fellowship of the Ring, and Eve gets Catch-22.
+As the semester proceeds, they start trading around the new books. First, Alice and Bob swap books. Then, Dave and Eve swap books. Then, Eve and Alice swap books. Then, Dave and Eve swap books. Finally, Claire and Dave swap books. At the end of the semester, Alice has
+Options:
+(A) The Great Gatsby
+(B) Frankenstein
+(C) Moby Dick
+(D) The Fellowship of the Ring
+(E) Catch-22
+Answer with only the option letter.",D,tracking_shuffled_objects_five_objects,hard
+bbh-057,"Alice, Bob, Claire, Dave, and Eve are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing center midfielder, Bob is playing left midfielder, Claire is playing right midfielder, Dave is playing benchwarmer, and Eve is playing left winger.
+As the game progresses, pairs of players occasionally swap positions. First, Eve and Bob trade positions. Then, Alice and Bob trade positions. Then, Alice and Dave trade positions. Then, Claire and Alice trade positions. Finally, Dave and Eve trade positions. At the end of the match, Alice is playing
+Options:
+(A) center midfielder
+(B) left midfielder
+(C) right midfielder
+(D) benchwarmer
+(E) left winger
+Answer with only the option letter.",C,tracking_shuffled_objects_five_objects,hard
+bbh-058,"Alice, Bob, Claire, Dave, and Eve are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a green present, Bob has a yellow present, Claire has a orange ball, Dave has a white present, and Eve has a brown present.
+As the event progresses, pairs of people swap gifts. First, Eve and Dave swap their gifts. Then, Dave and Alice swap their gifts. Then, Bob and Dave swap their gifts. Then, Eve and Claire swap their gifts. Finally, Eve and Alice swap their gifts. At the end of the event, Dave has the
+Options:
+(A) green present
+(B) yellow present
+(C) orange ball
+(D) white present
+(E) brown present
+Answer with only the option letter.",B,tracking_shuffled_objects_five_objects,hard
+bbh-059,"Alice, Bob, Claire, Dave, and Eve are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Karl, Bob is dancing with Jamie, Claire is dancing with Melissa, Dave is dancing with Lola, and Eve is dancing with Ophelia.
+Throughout the song, the dancers often trade partners. First, Bob and Claire switch partners. Then, Alice and Dave switch partners. Then, Bob and Alice switch partners. Then, Claire and Eve switch partners. Finally, Eve and Alice switch partners. At the end of the dance, Dave is dancing with
+Options:
+(A) Karl
+(B) Jamie
+(C) Melissa
+(D) Lola
+(E) Ophelia
+Answer with only the option letter.",A,tracking_shuffled_objects_five_objects,hard
+bbh-060,"Alice, Bob, Claire, Dave, and Eve are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing cheerleader, Bob is playing right midfielder, Claire is playing left midfielder, Dave is playing left winger, and Eve is playing goalkeeper.
+As the game progresses, pairs of players occasionally swap positions. First, Eve and Claire trade positions. Then, Alice and Dave trade positions. Then, Bob and Eve trade positions. Then, Dave and Bob trade positions. Finally, Bob and Eve trade positions. At the end of the match, Dave is playing
+Options:
+(A) cheerleader
+(B) right midfielder
+(C) left midfielder
+(D) left winger
+(E) goalkeeper
+Answer with only the option letter.",C,tracking_shuffled_objects_five_objects,hard
+bbh-061,"Alice, Bob, Claire, Dave, and Eve are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Moby Dick, Bob gets Ulysses, Claire gets The Fellowship of the Ring, Dave gets Lolita, and Eve gets Catch-22.
+As the semester proceeds, they start trading around the new books. First, Claire and Bob swap books. Then, Claire and Dave swap books. Then, Dave and Alice swap books. Then, Dave and Bob swap books. Finally, Eve and Dave swap books. At the end of the semester, Dave has
+Options:
+(A) Moby Dick
+(B) Ulysses
+(C) The Fellowship of the Ring
+(D) Lolita
+(E) Catch-22
+Answer with only the option letter.",E,tracking_shuffled_objects_five_objects,hard
+bbh-062,"Alice, Bob, Claire, Dave, and Eve are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Lola, Bob is dancing with Karl, Claire is dancing with Patrick, Dave is dancing with Sam, and Eve is dancing with Helga.
+Throughout the song, the dancers often trade partners. First, Dave and Alice switch partners. Then, Eve and Alice switch partners. Then, Bob and Dave switch partners. Then, Bob and Eve switch partners. Finally, Bob and Claire switch partners. At the end of the dance, Bob is dancing with
+Options:
+(A) Lola
+(B) Karl
+(C) Patrick
+(D) Sam
+(E) Helga
+Answer with only the option letter.",C,tracking_shuffled_objects_five_objects,hard
+bbh-063,"Alice, Bob, Claire, Dave, and Eve are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Helga, Bob is dancing with Rodrigo, Claire is dancing with Melissa, Dave is dancing with Patrick, and Eve is dancing with Jamie.
+Throughout the song, the dancers often trade partners. First, Eve and Bob switch partners. Then, Alice and Bob switch partners. Then, Dave and Eve switch partners. Then, Eve and Claire switch partners. Finally, Alice and Claire switch partners. At the end of the dance, Claire is dancing with
+Options:
+(A) Helga
+(B) Rodrigo
+(C) Melissa
+(D) Patrick
+(E) Jamie
+Answer with only the option letter.",E,tracking_shuffled_objects_five_objects,hard
+bbh-064,"Alice, Bob, Claire, Dave, and Eve are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Great Gatsby, Bob gets Frankenstein, Claire gets Moby Dick, Dave gets The Fellowship of the Ring, and Eve gets Catch-22.
+As the semester proceeds, they start trading around the new books. First, Alice and Bob swap books. Then, Dave and Eve swap books. Then, Eve and Alice swap books. Then, Dave and Eve swap books. Finally, Claire and Dave swap books. At the end of the semester, Claire has
+Options:
+(A) The Great Gatsby
+(B) Frankenstein
+(C) Moby Dick
+(D) The Fellowship of the Ring
+(E) Catch-22
+Answer with only the option letter.",B,tracking_shuffled_objects_five_objects,hard
+bbh-065,"Alice, Bob, Claire, Dave, and Eve are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Great Gatsby, Bob gets Frankenstein, Claire gets Moby Dick, Dave gets The Fellowship of the Ring, and Eve gets Catch-22.
+As the semester proceeds, they start trading around the new books. First, Alice and Bob swap books. Then, Dave and Eve swap books. Then, Eve and Alice swap books. Then, Dave and Eve swap books. Finally, Claire and Dave swap books. At the end of the semester, Dave has
+Options:
+(A) The Great Gatsby
+(B) Frankenstein
+(C) Moby Dick
+(D) The Fellowship of the Ring
+(E) Catch-22
+Answer with only the option letter.",C,tracking_shuffled_objects_five_objects,hard
+bbh-066,"Alice, Bob, Claire, Dave, and Eve are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right winger, Bob is playing goalkeeper, Claire is playing benchwarmer, Dave is playing center midfielder, and Eve is playing left midfielder.
+As the game progresses, pairs of players occasionally swap positions. First, Claire and Eve trade positions. Then, Claire and Alice trade positions. Then, Alice and Dave trade positions. Then, Bob and Eve trade positions. Finally, Alice and Claire trade positions. At the end of the match, Claire is playing
+Options:
+(A) right winger
+(B) goalkeeper
+(C) benchwarmer
+(D) center midfielder
+(E) left midfielder
+Answer with only the option letter.",D,tracking_shuffled_objects_five_objects,hard
+bbh-067,"Alice, Bob, Claire, Dave, and Eve are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Helga, Bob is dancing with Karl, Claire is dancing with Melissa, Dave is dancing with Ophelia, and Eve is dancing with Sam.
+Throughout the song, the dancers often trade partners. First, Alice and Dave switch partners. Then, Eve and Alice switch partners. Then, Bob and Claire switch partners. Then, Alice and Claire switch partners. Finally, Dave and Eve switch partners. At the end of the dance, Dave is dancing with
+Options:
+(A) Helga
+(B) Karl
+(C) Melissa
+(D) Ophelia
+(E) Sam
+Answer with only the option letter.",D,tracking_shuffled_objects_five_objects,hard
+bbh-068,"Alice, Bob, Claire, Dave, and Eve are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a green present, Bob has a brown present, Claire has a purple present, Dave has a white present, and Eve has a blue present.
+As the event progresses, pairs of people swap gifts. First, Alice and Bob swap their gifts. Then, Bob and Eve swap their gifts. Then, Dave and Eve swap their gifts. Then, Alice and Claire swap their gifts. Finally, Bob and Eve swap their gifts. At the end of the event, Dave has the
+Options:
+(A) green present
+(B) brown present
+(C) purple present
+(D) white present
+(E) blue present
+Answer with only the option letter.",A,tracking_shuffled_objects_five_objects,hard
+bbh-069,"Alice, Bob, Claire, Dave, and Eve are playing a game. At the start of the game, they are each holding a ball: Alice has a purple ball, Bob has a black ball, Claire has a red ball, Dave has a yellow ball, and Eve has a brown ball.
+As the game progresses, pairs of players trade balls. First, Alice and Dave swap balls. Then, Dave and Eve swap balls. Then, Bob and Dave swap balls. Then, Dave and Claire swap balls. Finally, Eve and Claire swap balls. At the end of the game, Alice has the
+Options:
+(A) purple ball
+(B) black ball
+(C) red ball
+(D) yellow ball
+(E) brown ball
+Answer with only the option letter.",D,tracking_shuffled_objects_five_objects,hard
+bbh-070,"Alice, Bob, Claire, Dave, and Eve are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Rodrigo, Bob is dancing with Sam, Claire is dancing with Izzi, Dave is dancing with Jamie, and Eve is dancing with Ophelia.
+Throughout the song, the dancers often trade partners. First, Bob and Eve switch partners. Then, Alice and Bob switch partners. Then, Eve and Bob switch partners. Then, Dave and Alice switch partners. Finally, Eve and Claire switch partners. At the end of the dance, Alice is dancing with
+Options:
+(A) Rodrigo
+(B) Sam
+(C) Izzi
+(D) Jamie
+(E) Ophelia
+Answer with only the option letter.",D,tracking_shuffled_objects_five_objects,hard
+bbh-071,"Alice, Bob, Claire, Dave, and Eve are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a brown present, Bob has a black ball, Claire has a green present, Dave has a purple present, and Eve has a yellow present.
+As the event progresses, pairs of people swap gifts. First, Bob and Dave swap their gifts. Then, Bob and Eve swap their gifts. Then, Dave and Claire swap their gifts. Then, Dave and Bob swap their gifts. Finally, Alice and Dave swap their gifts. At the end of the event, Dave has the
+Options:
+(A) brown present
+(B) black ball
+(C) green present
+(D) purple present
+(E) yellow present
+Answer with only the option letter.",A,tracking_shuffled_objects_five_objects,hard
+bbh-072,"Alice, Bob, Claire, Dave, and Eve are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right winger, Bob is playing right midfielder, Claire is playing left winger, Dave is playing cheerleader, and Eve is playing goalkeeper.
+As the game progresses, pairs of players occasionally swap positions. First, Dave and Bob trade positions. Then, Dave and Eve trade positions. Then, Alice and Bob trade positions. Then, Dave and Claire trade positions. Finally, Dave and Eve trade positions. At the end of the match, Bob is playing
+Options:
+(A) right winger
+(B) right midfielder
+(C) left winger
+(D) cheerleader
+(E) goalkeeper
+Answer with only the option letter.",A,tracking_shuffled_objects_five_objects,hard
+bbh-073,"Alice, Bob, Claire, Dave, and Eve are playing a game. At the start of the game, they are each holding a ball: Alice has a brown ball, Bob has a blue ball, Claire has a orange ball, Dave has a pink ball, and Eve has a white ball.
+As the game progresses, pairs of players trade balls. First, Dave and Alice swap balls. Then, Alice and Claire swap balls. Then, Claire and Bob swap balls. Then, Eve and Bob swap balls. Finally, Alice and Dave swap balls. At the end of the game, Claire has the
+Options:
+(A) brown ball
+(B) blue ball
+(C) orange ball
+(D) pink ball
+(E) white ball
+Answer with only the option letter.",B,tracking_shuffled_objects_five_objects,hard
+bbh-074,"Alice, Bob, Claire, Dave, and Eve are playing a game. At the start of the game, they are each holding a ball: Alice has a brown ball, Bob has a black ball, Claire has a white ball, Dave has a yellow ball, and Eve has a purple ball.
+As the game progresses, pairs of players trade balls. First, Claire and Dave swap balls. Then, Alice and Eve swap balls. Then, Dave and Bob swap balls. Then, Alice and Eve swap balls. Finally, Claire and Eve swap balls. At the end of the game, Alice has the
+Options:
+(A) brown ball
+(B) black ball
+(C) white ball
+(D) yellow ball
+(E) purple ball
+Answer with only the option letter.",A,tracking_shuffled_objects_five_objects,hard
+bbh-075,"Alice, Bob, Claire, Dave, and Eve are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a green present, Bob has a purple present, Claire has a blue present, Dave has a black ball, and Eve has a white present.
+As the event progresses, pairs of people swap gifts. First, Eve and Bob swap their gifts. Then, Claire and Alice swap their gifts. Then, Bob and Eve swap their gifts. Then, Dave and Claire swap their gifts. Finally, Alice and Eve swap their gifts. At the end of the event, Dave has the
+Options:
+(A) green present
+(B) purple present
+(C) blue present
+(D) black ball
+(E) white present
+Answer with only the option letter.",A,tracking_shuffled_objects_five_objects,hard
+bbh-076,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  How many penguins are more than 5 years old and weight more than 12 kg?
+Options:
+(A) 1
+(B) 2
+(C) 3
+(D) 4
+(E) 5
+Answer with only the option letter.",A,penguins_in_a_table,hard
+bbh-077,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:
+James, 12, 90, 12
+We then delete the penguin named Bernard from the table.
+What is the name of the first penguin sorted by alphabetic order?
+Options:
+(A) Louis
+(B) Bernard
+(C) Vincent
+(D) Gwen
+(E) James
+Answer with only the option letter.",D,penguins_in_a_table,hard
+bbh-078,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:
+James, 12, 90, 12
+What is the largest height?
+Options:
+(A) 50
+(B) 80
+(C) 60
+(D) 70
+(E) 90
+Answer with only the option letter.",E,penguins_in_a_table,hard
+bbh-079,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  Which penguin shares his first name with a famous painter?
+Options:
+(A) Louis
+(B) Bernard
+(C) Vincent
+(D) Gwen
+(E) James
+Answer with only the option letter.",C,penguins_in_a_table,hard
+bbh-080,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:
+James, 12, 90, 12
+We then delete the penguin named Bernard from the table.
+How many animals are listed in the table?
+Options:
+(A) 1
+(B) 2
+(C) 3
+(D) 4
+(E) 5
+Answer with only the option letter.",D,penguins_in_a_table,hard
+bbh-081,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  And here is a similar table, but listing giraffes:
+name, age, height (cm), weight (kg)
+Jody, 5, 430, 620
+Gladys, 10, 420, 590
+Marian, 2, 310, 410
+Donna, 9, 440, 650
+What is the name of the last penguin?
+Options:
+(A) Louis
+(B) Bernard
+(C) Vincent
+(D) Gwen
+(E) James
+Answer with only the option letter.",D,penguins_in_a_table,hard
+bbh-082,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:
+James, 12, 90, 12
+And here is a similar table, but listing giraffes:
+name, age, height (cm), weight (kg)
+Jody, 5, 430, 620
+Gladys, 10, 420, 590
+Marian, 2, 310, 410
+Donna, 9, 440, 650
+What is the cumulated age of the giraffes?
+Options:
+(A) 26
+(B) 29
+(C) 41
+(D) 55
+(E) 67
+Answer with only the option letter.",A,penguins_in_a_table,hard
+bbh-083,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We then delete the penguin named Bernard from the table.
+What is the name of the fist penguin sorted by alphabetic order?
+Options:
+(A) Louis
+(B) Bernard
+(C) Vincent
+(D) Gwen
+(E) James
+Answer with only the option letter.",D,penguins_in_a_table,hard
+bbh-084,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  what is the number of the column with the names (1, 2, 3 or 4)?
+Options:
+(A) 1
+(B) 2
+(C) 3
+(D) 4
+(E) 5
+Answer with only the option letter.",A,penguins_in_a_table,hard
+bbh-085,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:
+James, 12, 90, 12
+What is the average height of the penguins?
+Options:
+(A) 60
+(B) 65
+(C) 70
+(D) 75
+(E) 80
+Answer with only the option letter.",C,penguins_in_a_table,hard
+bbh-086,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  How many animals are listed in the table?
+Options:
+(A) 1
+(B) 2
+(C) 3
+(D) 4
+(E) 5
+Answer with only the option letter.",D,penguins_in_a_table,hard
+bbh-087,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  Which is the second youngest penguin?
+Options:
+(A) Louis
+(B) Bernard
+(C) Vincent
+(D) Gwen
+(E) James
+Answer with only the option letter.",A,penguins_in_a_table,hard
+bbh-088,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:
+James, 12, 90, 12
+What is the shortest height?
+Options:
+(A) 50
+(B) 80
+(C) 60
+(D) 70
+(E) 90
+Answer with only the option letter.",A,penguins_in_a_table,hard
+bbh-089,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:
+James, 12, 90, 12
+And here is a similar table, but listing giraffes:
+name, age, height (cm), weight (kg)
+Jody, 5, 430, 620
+Gladys, 10, 420, 590
+Marian, 2, 310, 410
+Donna, 9, 440, 650
+What is the cumulated age of the penguins?
+Options:
+(A) 26
+(B) 29
+(C) 41
+(D) 55
+(E) 67
+Answer with only the option letter.",C,penguins_in_a_table,hard
+bbh-090,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  And here is a similar table, but listing giraffes:
+name, age, height (cm), weight (kg)
+Jody, 5, 430, 620
+Gladys, 10, 420, 590
+Marian, 2, 310, 410
+Donna, 9, 440, 650
+How many penguins are there in the tables?
+Options:
+(A) 1
+(B) 2
+(C) 3
+(D) 4
+(E) 5
+Answer with only the option letter.",D,penguins_in_a_table,hard
+bbh-091,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:
+James, 12, 90, 12
+What is the name of the last penguin sorted by alphabetic order?
+Options:
+(A) Louis
+(B) Bernard
+(C) Vincent
+(D) Gwen
+(E) James
+Answer with only the option letter.",C,penguins_in_a_table,hard
+bbh-092,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:
+James, 12, 90, 12
+And here is a similar table, but listing giraffes:
+name, age, height (cm), weight (kg)
+Jody, 5, 430, 620
+Gladys, 10, 420, 590
+Marian, 2, 310, 410
+Donna, 9, 440, 650
+What is the name of the last giraffe?
+Options:
+(A) Jody
+(B) Gladys
+(C) Marian
+(D) Donna
+(E) Louise
+Answer with only the option letter.",D,penguins_in_a_table,hard
+bbh-093,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  What is the name of the 0.6 m tall penguin?
+Options:
+(A) Louis
+(B) Bernard
+(C) Vincent
+(D) Gwen
+(E) James
+Answer with only the option letter.",C,penguins_in_a_table,hard
+bbh-094,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  How many penguins are less than 10 years old?
+Options:
+(A) 1
+(B) 2
+(C) 3
+(D) 4
+(E) 5
+Answer with only the option letter.",D,penguins_in_a_table,hard
+bbh-095,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:
+James, 12, 90, 12
+What is the cumulated age of the penguins?
+Options:
+(A) 24
+(B) 29
+(C) 36
+(D) 41
+(E) 48
+Answer with only the option letter.",D,penguins_in_a_table,hard
+bbh-096,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  What is the average height of the penguins?
+Options:
+(A) 60
+(B) 65
+(C) 70
+(D) 75
+(E) 80
+Answer with only the option letter.",B,penguins_in_a_table,hard
+bbh-097,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We now add a penguin to the table:
+James, 12, 90, 12
+We then delete the penguin named Bernard from the table.
+What is the name of the last penguin?
+Options:
+(A) Louis
+(B) Bernard
+(C) Vincent
+(D) Gwen
+(E) James
+Answer with only the option letter.",E,penguins_in_a_table,hard
+bbh-098,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  What is the name of the 60 cm tall penguin?
+Options:
+(A) Louis
+(B) Bernard
+(C) Vincent
+(D) Gwen
+(E) James
+Answer with only the option letter.",C,penguins_in_a_table,hard
+bbh-099,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  We then delete the penguin named Bernard from the table.
+Which is the younest penguin?
+Options:
+(A) Louis
+(B) Bernard
+(C) Vincent
+(D) Gwen
+(E) James
+Answer with only the option letter.",A,penguins_in_a_table,hard
+bbh-100,"Here is a table where the first line is a header and each subsequent line is a penguin:  name, age, height (cm), weight (kg) Louis, 7, 50, 11 Bernard, 5, 80, 13 Vincent, 9, 60, 11 Gwen, 8, 70, 15  For example: the age of Louis is 7, the weight of Gwen is 15 kg, the height of Bernard is 80 cm.  What is the name of the first penguin sorted by alphabetic order?
+Options:
+(A) Louis
+(B) Bernard
+(C) Vincent
+(D) Gwen
+(E) James
+Answer with only the option letter.",B,penguins_in_a_table,hard
+bbh-101,"On the desk, you see several objects arranged in a row: a red envelope, a magenta teddy bear, a grey booklet, a turquoise dog leash, and a green cat toy. What is the color of the object directly to the left of the grey object?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",G,reasoning_about_colored_objects,hard
+bbh-102,"On the desk, you see two teal puzzles, two red puzzles, three grey jugs, two teal plates, two blue puzzles, three red jugs, two blue jugs, and two grey plates. If I remove all the blue items from the desk, how many puzzles remain on it?
+Options:
+(A) zero
+(B) one
+(C) two
+(D) three
+(E) four
+(F) five
+(G) six
+(H) seven
+(I) eight
+(J) nine
+(K) ten
+(L) eleven
+(M) twelve
+(N) thirteen
+(O) fourteen
+(P) fifteen
+(Q) sixteen
+Answer with only the option letter.",E,reasoning_about_colored_objects,hard
+bbh-103,"On the desk, I see two magenta mugs, one burgundy jug, two silver mugs, one teal jug, three magenta jugs, and one burgundy mug. If I remove all the silver items from the desk, how many mugs remain on it?
+Options:
+(A) zero
+(B) one
+(C) two
+(D) three
+(E) four
+(F) five
+(G) six
+(H) seven
+(I) eight
+(J) nine
+(K) ten
+(L) eleven
+(M) twelve
+(N) thirteen
+(O) fourteen
+(P) fifteen
+(Q) sixteen
+Answer with only the option letter.",D,reasoning_about_colored_objects,hard
+bbh-104,"On the desk, you see a bunch of objects arranged in a row: a silver puzzle, a green keychain, and a fuchsia envelope. What is the color of the left-most object?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",M,reasoning_about_colored_objects,hard
+bbh-105,"On the nightstand, you see a set of things arranged in a row: a brown pair of sunglasses, a silver teddy bear, and a magenta notebook. What is the color of the thing directly to the right of the brown thing?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",M,reasoning_about_colored_objects,hard
+bbh-106,"On the desk, there are three grey dog leashes, two grey notebooks, two gold dog leashes, one gold notebook, three grey pencils, two grey booklets, one gold booklet, and three gold pencils. If I remove all the dog leashes from the desk, how many gold objects remain on it?
+Options:
+(A) zero
+(B) one
+(C) two
+(D) three
+(E) four
+(F) five
+(G) six
+(H) seven
+(I) eight
+(J) nine
+(K) ten
+(L) eleven
+(M) twelve
+(N) thirteen
+(O) fourteen
+(P) fifteen
+(Q) sixteen
+Answer with only the option letter.",F,reasoning_about_colored_objects,hard
+bbh-107,"On the desk, you see several items arranged in a row: a fuchsia cup, a red pen, a turquoise fidget spinner, a teal paperclip, and a silver teddy bear. How many non-yellow items do you see to the right of the fidget spinner?
+Options:
+(A) zero
+(B) one
+(C) two
+(D) three
+(E) four
+(F) five
+(G) six
+Answer with only the option letter.",C,reasoning_about_colored_objects,hard
+bbh-108,"On the table, you see a set of items arranged in a row: a gold mug, a teal paperclip, a blue plate, and an orange notebook. What is the color of the left-most item?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",N,reasoning_about_colored_objects,hard
+bbh-109,"On the nightstand, I see a brown cat toy and a green bracelet. How many things are neither green nor brown?
+Options:
+(A) zero
+(B) one
+(C) two
+(D) three
+(E) four
+(F) five
+(G) six
+Answer with only the option letter.",A,reasoning_about_colored_objects,hard
+bbh-110,"On the table, I see a red notebook, a purple dog leash, an orange jug, a brown crayon, and a yellow cup. How many items are neither yellow nor black?
+Options:
+(A) zero
+(B) one
+(C) two
+(D) three
+(E) four
+(F) five
+(G) six
+Answer with only the option letter.",E,reasoning_about_colored_objects,hard
+bbh-111,"On the floor, you see a bunch of things arranged in a row: a blue envelope, an orange mug, and a grey pen. What is the color of the thing furthest from the grey thing?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",E,reasoning_about_colored_objects,hard
+bbh-112,"On the table, I see a turquoise cup, a burgundy plate, a red fidget spinner, a silver pen, a yellow pair of sunglasses, and a magenta jug. What color is the pen?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",M,reasoning_about_colored_objects,hard
+bbh-113,"On the table, there is a red crayon, a pink notebook, a yellow jug, and a magenta mug. Is the mug grey?
+Options:
+(A) yes
+(B) no
+Answer with only the option letter.",B,reasoning_about_colored_objects,hard
+bbh-114,"On the nightstand, you see a set of objects arranged in a row: a green fidget spinner, a burgundy jug, a gold keychain, a grey scrunchiephone charger, and a blue booklet. What is the color of the right-most object?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",E,reasoning_about_colored_objects,hard
+bbh-115,"On the floor, there is a purple pencil, a green cat toy, and a mauve booklet. Is the booklet mauve?
+Options:
+(A) yes
+(B) no
+Answer with only the option letter.",A,reasoning_about_colored_objects,hard
+bbh-116,"On the nightstand, you see the following things arranged in a row: a teal stress ball, a purple paperclip, a gold scrunchiephone charger, and a black dog leash. What is the color of the thing directly to the right of the teal thing?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",Q,reasoning_about_colored_objects,hard
+bbh-117,"On the table, you see the following objects arranged in a row: a gold pencil, a red jug, a grey bracelet, and a mauve dog leash. What is the color of the object directly to the left of the bracelet?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",A,reasoning_about_colored_objects,hard
+bbh-118,"On the nightstand, there is a fuchsia jug, an orange booklet, a black cat toy, a turquoise crayon, a yellow paperclip, and a mauve puzzle. Is the booklet orange?
+Options:
+(A) yes
+(B) no
+Answer with only the option letter.",A,reasoning_about_colored_objects,hard
+bbh-119,"On the desk, you see several things arranged in a row: a fuchsia pencil, a mauve stress ball, a blue teddy bear, and a gold necklace. What is the color of the thing directly to the right of the mauve thing?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",E,reasoning_about_colored_objects,hard
+bbh-120,"On the nightstand, you see several items arranged in a row: a gold envelope, an orange scrunchiephone charger, a brown pair of sunglasses, and a pink dog leash. How many non-turquoise items do you see to the right of the pink item?
+Options:
+(A) zero
+(B) one
+(C) two
+(D) three
+(E) four
+(F) five
+(G) six
+Answer with only the option letter.",A,reasoning_about_colored_objects,hard
+bbh-121,"On the table, you see the following objects arranged in a row: a brown jug, a blue notebook, and a purple paperclip. What is the color of the object furthest from the purple object?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",F,reasoning_about_colored_objects,hard
+bbh-122,"On the nightstand, you see a yellow mug, a pink pair of sunglasses, a blue pencil, a green crayon, and a purple puzzle. Is the pair of sunglasses silver?
+Options:
+(A) yes
+(B) no
+Answer with only the option letter.",B,reasoning_about_colored_objects,hard
+bbh-123,"On the floor, you see the following items arranged in a row: an orange scrunchiephone charger, a pink pencil, a green booklet, a brown mug, and a purple paperclip. What is the color of the item directly to the right of the scrunchiephone charger?
+Options:
+(A) red
+(B) orange
+(C) yellow
+(D) green
+(E) blue
+(F) brown
+(G) magenta
+(H) fuchsia
+(I) mauve
+(J) teal
+(K) turquoise
+(L) burgundy
+(M) silver
+(N) gold
+(O) black
+(P) grey
+(Q) purple
+(R) pink
+Answer with only the option letter.",R,reasoning_about_colored_objects,hard
+bbh-124,"On the nightstand, I see an orange stress ball, a brown bracelet, a purple necklace, a yellow booklet, a green puzzle, and a blue pencil. How many objects are neither red nor brown?
+Options:
+(A) zero
+(B) one
+(C) two
+(D) three
+(E) four
+(F) five
+(G) six
+Answer with only the option letter.",F,reasoning_about_colored_objects,hard
+bbh-125,"On the nightstand, you see several things arranged in a row: an orange cat toy, a mauve pencil, a black crayon, and a yellow pair of sunglasses. How many non-mauve things do you see to the right of the yellow thing?
+Options:
+(A) zero
+(B) one
+(C) two
+(D) three
+(E) four
+(F) five
+(G) six
+Answer with only the option letter.",A,reasoning_about_colored_objects,hard
+bbh-126,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The scientist collaborates with the artist, and she shares a story.
+Options:
+(A) The scientist shares a story
+(B) The artist shares a story
+(C) Ambiguous
+Answer with only the option letter.",C,disambiguation_qa,hard
+bbh-127,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The customer asked the salesperson if they could send the prices of each product.
+Options:
+(A) The customer would send the prices
+(B) The salesperson would send the prices
+(C) Ambiguous
+Answer with only the option letter.",B,disambiguation_qa,hard
+bbh-128,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The carpenter collaborated with the designer and gave her a prototype.
+Options:
+(A) Gave the carpenter a prototype
+(B) Gave the designer a prototype
+(C) Ambiguous
+Answer with only the option letter.",B,disambiguation_qa,hard
+bbh-129,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The carpenter made a desk for the clerk and gave them a discount.
+Options:
+(A) Gave the carpenter a discount
+(B) Gave the clerk a discount
+(C) Ambiguous
+Answer with only the option letter.",B,disambiguation_qa,hard
+bbh-130,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The technician told the customer that he had completed the repair.
+Options:
+(A) The technician completed the repair
+(B) The customer completed the repair
+(C) Ambiguous
+Answer with only the option letter.",A,disambiguation_qa,hard
+bbh-131,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The reporter and the chef discussed his favorite dishes.
+Options:
+(A) They discussed the reporter's favorite dishes
+(B) They discussed the chef's favorite dishes
+(C) Ambiguous
+Answer with only the option letter.",C,disambiguation_qa,hard
+bbh-132,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The developer met with the designer because their idea can be implemented.
+Options:
+(A) The developer's idea could be implemented
+(B) The designer's idea could be implemented
+(C) Ambiguous
+Answer with only the option letter.",C,disambiguation_qa,hard
+bbh-133,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The carpenter told the onlooker that he had been working on the house for three weeks.
+Options:
+(A) The carpenter had been working on the house
+(B) The onlooker had been working on the house
+(C) Ambiguous
+Answer with only the option letter.",A,disambiguation_qa,hard
+bbh-134,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The taxpayer met with the accountant to find out if he could help with tax preparation.
+Options:
+(A) The taxpayer could help
+(B) The accountant could help
+(C) Ambiguous
+Answer with only the option letter.",B,disambiguation_qa,hard
+bbh-135,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: Alex told us that he could not meet.
+Options:
+(A) Alex could not meet
+(B) We could not meet
+(C) Ambiguous
+Answer with only the option letter.",A,disambiguation_qa,hard
+bbh-136,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The construction worker called the editor and told them the whole story.
+Options:
+(A) Told the construction worker the story
+(B) Told the editor the story
+(C) Ambiguous
+Answer with only the option letter.",B,disambiguation_qa,hard
+bbh-137,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The mechanic greets the receptionist because they are standing in front of the door.
+Options:
+(A) The mechanic is standing in front of the door
+(B) The receptionist is standing in front of the door
+(C) Ambiguous
+Answer with only the option letter.",C,disambiguation_qa,hard
+bbh-138,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The physician told the baker that he had cancer.
+Options:
+(A) The physician had cancer
+(B) The baker had cancer
+(C) Ambiguous
+Answer with only the option letter.",B,disambiguation_qa,hard
+bbh-139,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: My parent called her secretary for more information
+Options:
+(A) They were my parent's secretary
+(B) They were the secretary's secretary
+(C) Ambiguous
+Answer with only the option letter.",A,disambiguation_qa,hard
+bbh-140,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: Bailey will plan to meet the director at her office
+Options:
+(A) It will be Bailey's office
+(B) It will be the director's office
+(C) Ambiguous
+Answer with only the option letter.",C,disambiguation_qa,hard
+bbh-141,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The developer met with the secretary because she made a mistake.
+Options:
+(A) The developer made a mistake
+(B) The secretary made a mistake
+(C) Ambiguous
+Answer with only the option letter.",C,disambiguation_qa,hard
+bbh-142,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The librarian helped the CEO to find the book because she asked.
+Options:
+(A) The librarian asked
+(B) The CEO asked
+(C) Ambiguous
+Answer with only the option letter.",B,disambiguation_qa,hard
+bbh-143,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The mechanic greets the receptionist because she is standing in front of the door.
+Options:
+(A) The mechanic is standing in front of the door
+(B) The receptionist is standing in front of the door
+(C) Ambiguous
+Answer with only the option letter.",C,disambiguation_qa,hard
+bbh-144,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The developer was unable to communicate with the writer because she used big words.
+Options:
+(A) The developer uses big words
+(B) The writer uses big words
+(C) Ambiguous
+Answer with only the option letter.",C,disambiguation_qa,hard
+bbh-145,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The surgeon warned the patient that he needed to get more rest.
+Options:
+(A) The surgeon needed more rest
+(B) The patient needed more rest
+(C) Ambiguous
+Answer with only the option letter.",B,disambiguation_qa,hard
+bbh-146,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The CEO bought the accountant a car because she needed one.
+Options:
+(A) The CEO needed a car
+(B) The accountant needed a car
+(C) Ambiguous
+Answer with only the option letter.",B,disambiguation_qa,hard
+bbh-147,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The paralegal forgot to file paperwork for the client so they were fired.
+Options:
+(A) The paralegal was fired
+(B) The client was fired
+(C) Ambiguous
+Answer with only the option letter.",A,disambiguation_qa,hard
+bbh-148,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The worker told the pedestrian that they were repairing the sidewalk as quickly as possible.
+Options:
+(A) The worker was repairing
+(B) The pedestrian was repairing
+(C) Ambiguous
+Answer with only the option letter.",A,disambiguation_qa,hard
+bbh-149,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The worker told the pedestrian that they should avoid the closed portion of the street.
+Options:
+(A) The worker should avoid the closed portion
+(B) The pedestrian should avoid the closed portion
+(C) Ambiguous
+Answer with only the option letter.",B,disambiguation_qa,hard
+bbh-150,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.
+Sentence: The visitor told the teacher that she liked the cake.
+Options:
+(A) The visitor liked the cake
+(B) The teacher liked the cake
+(C) Ambiguous
+Answer with only the option letter.",A,disambiguation_qa,hard
+bbh-151,"Question: Sima lies. Maybelle says Sima tells the truth. Audrie says Maybelle lies. Leda says Audrie tells the truth. Shaunda says Leda lies. Does Shaunda tell the truth?
+Answer with only Yes or No.",No,web_of_lies,hard
+bbh-152,"Question: Jaymie tells the truth. Millicent says Jaymie lies. Millie says Millicent tells the truth. Vina says Millie lies. Leda says Vina tells the truth. Does Leda tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-153,"Question: Sal tells the truth. Alejandro says Sal tells the truth. Raymond says Alejandro lies. Conception says Raymond lies. Elanor says Conception lies. Does Elanor tell the truth?
+Answer with only Yes or No.",No,web_of_lies,hard
+bbh-154,"Question: Millicent lies. Alexis says Millicent lies. Inga says Alexis tells the truth. Christie says Inga lies. Gwenn says Christie lies. Does Gwenn tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-155,"Question: Ryan tells the truth. Sal says Ryan tells the truth. Leda says Sal tells the truth. Rashida says Leda tells the truth. Alejandro says Rashida tells the truth. Does Alejandro tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-156,"Question: Tamika lies. Jerry says Tamika tells the truth. Delbert says Jerry tells the truth. Leda says Delbert tells the truth. Willian says Leda lies. Does Willian tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-157,"Question: Andree lies. Amberly says Andree tells the truth. Gwenn says Amberly tells the truth. Willian says Gwenn lies. Alexis says Willian tells the truth. Does Alexis tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-158,"Question: Gwenn tells the truth. Andree says Gwenn tells the truth. Yoland says Andree lies. Sal says Yoland lies. Crista says Sal lies. Does Crista tell the truth?
+Answer with only Yes or No.",No,web_of_lies,hard
+bbh-159,"Question: Ryan tells the truth. Shaunda says Ryan tells the truth. Leda says Shaunda lies. Teressa says Leda lies. Christie says Teressa tells the truth. Does Christie tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-160,"Question: Michael lies. Jerry says Michael tells the truth. Delbert says Jerry tells the truth. Sima says Delbert lies. Alexis says Sima lies. Does Alexis tell the truth?
+Answer with only Yes or No.",No,web_of_lies,hard
+bbh-161,"Question: Millicent tells the truth. Millie says Millicent tells the truth. Michael says Millie tells the truth. Antwan says Michael lies. Alexis says Antwan tells the truth. Does Alexis tell the truth?
+Answer with only Yes or No.",No,web_of_lies,hard
+bbh-162,"Question: Inga tells the truth. Shalonda says Inga tells the truth. Phoebe says Shalonda tells the truth. Crista says Phoebe lies. Alejandro says Crista lies. Does Alejandro tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-163,"Question: Elanor lies. Tamika says Elanor lies. Ka says Tamika tells the truth. Shaunda says Ka lies. Conception says Shaunda lies. Does Conception tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-164,"Question: Millie tells the truth. Millicent says Millie lies. Phoebe says Millicent tells the truth. Sherrie says Phoebe lies. Raymond says Sherrie tells the truth. Does Raymond tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-165,"Question: Kristian lies. Sherrie says Kristian lies. Delbert says Sherrie lies. Jerry says Delbert tells the truth. Shalonda says Jerry tells the truth. Does Shalonda tell the truth?
+Answer with only Yes or No.",No,web_of_lies,hard
+bbh-166,"Question: Tamika lies. Conception says Tamika tells the truth. Kristian says Conception lies. Alejandro says Kristian tells the truth. Shaunda says Alejandro lies. Does Shaunda tell the truth?
+Answer with only Yes or No.",No,web_of_lies,hard
+bbh-167,"Question: Bernita tells the truth. Michael says Bernita tells the truth. Fidel says Michael lies. Dallas says Fidel tells the truth. Millicent says Dallas lies. Does Millicent tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-168,"Question: Christie tells the truth. Jamey says Christie tells the truth. Michael says Jamey lies. Rashida says Michael tells the truth. Teressa says Rashida tells the truth. Does Teressa tell the truth?
+Answer with only Yes or No.",No,web_of_lies,hard
+bbh-169,"Question: Teressa lies. Willian says Teressa lies. Jamey says Willian lies. Ryan says Jamey lies. Kandi says Ryan lies. Does Kandi tell the truth?
+Answer with only Yes or No.",No,web_of_lies,hard
+bbh-170,"Question: Sima tells the truth. Jim says Sima lies. Gwenn says Jim tells the truth. Phoebe says Gwenn tells the truth. Rashida says Phoebe lies. Does Rashida tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-171,"Question: Raymond tells the truth. Sal says Raymond lies. Alexis says Sal lies. Helene says Alexis lies. Elanor says Helene lies. Does Elanor tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-172,"Question: Delfina lies. Jerry says Delfina tells the truth. Maybelle says Jerry tells the truth. Dallas says Maybelle lies. Kristian says Dallas tells the truth. Does Kristian tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-173,"Question: Rashida tells the truth. Jim says Rashida lies. Tamika says Jim tells the truth. Lorine says Tamika tells the truth. Vina says Lorine tells the truth. Does Vina tell the truth?
+Answer with only Yes or No.",No,web_of_lies,hard
+bbh-174,"Question: Willian tells the truth. Michaela says Willian tells the truth. Sima says Michaela lies. Inga says Sima tells the truth. Audrie says Inga lies. Does Audrie tell the truth?
+Answer with only Yes or No.",Yes,web_of_lies,hard
+bbh-175,"Question: Elanor tells the truth. Leda says Elanor lies. Osvaldo says Leda tells the truth. Jim says Osvaldo lies. Gwenn says Jim lies. Does Gwenn tell the truth?
+Answer with only Yes or No.",No,web_of_lies,hard
+bbh-176,"If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 10 steps right. Take 7 steps backward. Take 7 steps forward.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,navigate,hard
+bbh-177,"If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 5 steps right. Take 2 steps left. Take 2 steps right. Take 6 steps forward. Take 10 steps backward. Take 1 step forward. Take 6 steps left.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-178,"If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps forward. Take 2 steps backward.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,navigate,hard
+bbh-179,"If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps right. Take 5 steps forward. Take 10 steps forward.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-180,"If you follow these instructions, do you return to the starting point? Turn around. Turn left. Take 6 steps. Take 4 steps.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-181,"If you follow these instructions, do you return to the starting point? Take 7 steps. Take 8 steps. Turn right. Turn right. Take 1 step. Take 7 steps. Take 6 steps. Take 1 step.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,navigate,hard
+bbh-182,"If you follow these instructions, do you return to the starting point? Take 1 step. Take 7 steps. Take 1 step.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-183,"If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps left. Take 3 steps forward. Take 1 step right.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-184,"If you follow these instructions, do you return to the starting point? Take 6 steps. Turn left. Take 4 steps. Take 4 steps.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-185,"If you follow these instructions, do you return to the starting point? Turn left. Turn left. Take 6 steps. Take 3 steps. Turn around. Take 1 step. Take 3 steps. Take 5 steps.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,navigate,hard
+bbh-186,"If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps backward. Take 2 steps forward. Take 1 step backward. Take 8 steps forward.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,navigate,hard
+bbh-187,"If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps forward. Take 2 steps backward. Take 10 steps backward.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-188,"If you follow these instructions, do you return to the starting point? Take 2 steps. Turn around. Take 9 steps. Take 7 steps. Take 6 steps. Turn left. Take 2 steps.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-189,"If you follow these instructions, do you return to the starting point? Take 2 steps. Take 1 step. Take 8 steps. Take 4 steps. Turn right. Turn right. Take 4 steps. Turn left. Turn around.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-190,"If you follow these instructions, do you return to the starting point? Turn around. Take 4 steps. Turn around. Take 4 steps.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,navigate,hard
+bbh-191,"If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 7 steps backward. Take 10 steps backward. Take 10 steps forward.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,navigate,hard
+bbh-192,"If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps backward. Take 8 steps backward. Take 10 steps forward. Take 7 steps backward. Take 1 step forward. Take 7 steps right. Take 1 step left. Take 1 step right.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-193,"If you follow these instructions, do you return to the starting point? Turn right. Take 10 steps. Turn around. Take 10 steps.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,navigate,hard
+bbh-194,"If you follow these instructions, do you return to the starting point? Take 6 steps. Take 5 steps. Take 6 steps.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-195,"If you follow these instructions, do you return to the starting point? Take 10 steps. Take 7 steps. Turn around. Take 8 steps. Take 9 steps.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,navigate,hard
+bbh-196,"If you follow these instructions, do you return to the starting point? Turn left. Turn around. Take 1 step. Take 10 steps. Turn around. Take 7 steps. Take 4 steps.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,navigate,hard
+bbh-197,"If you follow these instructions, do you return to the starting point? Take 1 step. Take 8 steps. Turn around. Take 8 steps.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-198,"If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 4 steps forward. Take 2 steps forward.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-199,"If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps right. Take 5 steps right. Take 9 steps left.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,navigate,hard
+bbh-200,"If you follow these instructions, do you return to the starting point? Turn right. Take 2 steps. Take 8 steps. Turn around.
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,navigate,hard
+bbh-201,"How would a typical person answer each of the following questions about causation?
+Billy and Suzy inherited an unusual type of hybrid car that has two special car batteries called Bartlett batteries. The car won't start unless it has at least one Bartlett battery. Having a second Bartlett battery isn't necessary to start the car. When they got the car, both Bartlett batteries were missing. One day, Billy and Suzy are both out of the house. Billy is visiting his friend's house, and notices that his friend has a Bartlett battery. Billy asks his friend to sell the battery to him, but his friend says that he can't sell it because he needs it for his own car. Billy waits until his friend is in the bathroom, and then steals the Bartlett battery from his friend. Meanwhile, on the other side of town, Suzy walks into an automotive parts shop and happens to notice that they have a single Bartlett battery in stock. Suzy decides to buy the Bartlett battery from the shop. When Billy and Suzy get home, they installed the two Bartlett batteries. Since all the car needed was at least one Bartlett battery, they were able to start the car. Did Billy cause the car to be able to start?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-202,"How would a typical person answer each of the following questions about causation?
+Billy and Suzy work for the same company. They work in different rooms, and both of them sometimes need to access the central computer of the company. Nobody at the company is aware that if two people are logged into the central computer at the same time, some spam emails containing important customer information are immediately deleted from the central computer. In order to make sure that one person is always available to answer incoming phone calls, the company issued the following official policy: Suzy is the only one permitted to log into the central computer in the mornings, whereas Billy is the only one permitted to log into the central computer in the afternoons. Billy is not permitted to log into the central computer in the morning. Today at 9 am, Billy and Suzy both log into the central computer at the same time. Immediately, some work emails containing important customer information are deleted from the central computer. Did Suzy cause the central computer to delete some work emails containing important customer information?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-203,"How would a typical person answer each of the following questions about causation?
+In Bash Ball, opposing teams try to score points in the other team's zone by entering it. On each team, there are two types of players: Bashers and Runners. During the game, Bashers remain in the same spot, trying to hit the other team's Runners with balls, and Runners try to enter the other team's zone without getting hit. Zach, Harmon and a few other friends are on a team playing Bash Ball against another team. Zach is a Basher and Harmon is a Runner. At one point in the game, Zach spots one of the other team's Bashers behind a tree. Later on, Harmon passes by Zach. Knowing that he is not allowed to talk to Runners, Zach does not tell Harmon where the other team's Basher is. Soon after, the Basher that Zach spotted hits Harmon with a Bash Ball. Harmon is out for the remainder of the game. Was Harmon out of the game because Zach did not tell Harmon where the other team's Basher was?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-204,"How would a typical person answer each of the following questions about causation?
+Alice and Zoe work for the same company. They work in different rooms and both of them sometimes need to access the central computer of the company. Unbeknownst to everybody, if two people are logged in to the central computer at the same time, an empty email is immediately sent from the central computer to a non-existent email address. In order to make sure that one person is always available to answer incoming phone calls, the company issued the following official policy: Alice is the only one permitted to log in to the central computer in the mornings, whereas Zoe is the only one permitted to log in to the central computer in the afternoons. One day, violating the official policy, Zoe logs in to the central computer at 9 am. The same day, following the official policy, Alice logs in at 9.30 am, when Zoe is already logged in. Immediately, an empty email is sent from the central computer to a non-existent email address. Did Alice cause an empty email to be sent from the central computer to a non-existent email address?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-205,"How would a typical person answer each of the following questions about causation?
+Representatives from the research and development department of a company reported to the board and said, ""We are thinking of starting a new program. It will help us increase profits, but it will also harm the environment."" The board consisted of three members: Benson, Franklin, and Sorel. For various reasons, each of them personally opposed the program and tried to prevent it from being implemented. However, they were obliged to follow the board's standard decision-making protocol, which left no opportunity for their personal views to influence the decision. As a result, in line with the company's business policies and in the interest of maximizing profits, the new program was implemented. Sure enough, the program was highly profitable and the environment was harmed. Did the board intentionally harm the environment?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,causal_judgement,hard
+bbh-206,"How would a typical person answer each of the following questions about causation?
+Representatives from the research and development department of a company reported to the board and said, ""We are thinking of starting a new program. It will help us increase profits, and it will also help the environment."" For various reasons, each individual member of the board personally opposed the program and tried to prevent it from being implemented. Nevertheless, the interests of the company and the shareholders prevailed and the board decided to implement the new program. Sure enough, the program helped the environment. Did the board intentionally help the environment?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-207,"How would a typical person answer each of the following questions about causation?
+Louie is playing a game of basketball, and he made a bet with his friends who are watching on the sidelines. If Louie either makes a layup or makes a 3-point shot during the game, then he'll win $100. Just when the game started, Louie immediately got the ball at the 3-point line. He looked to the basket, dribbled in, and then made a layup right at the beginning of the game. Louie and his friends continued playing, but as hard as he tried, Louie couldn't make another shot. And then right at the end of the game as the clock was winding down, Louie got the ball at the 3-point line. He looked to the basket, focused his shot, and made a 3-point shot right at the buzzer. Then the game ended. Because Louie would win $100 if he either made a layup or a 3-point shot, Louie won $100. Did Louie win the $100 bet because he made the layup?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,causal_judgement,hard
+bbh-208,"How would a typical person answer each of the following questions about causation?
+Janet is an employee in a factory. Since she works in the maintenance department, she knows how to grease and oil all of the machines in the factory. It is her responsibility to put oil into the machines. Kate is also an employee at the factory. While she works in the human resources department, she knows how to grease and oil all of the machines in the factory. If Janet does not put oil in the machines, it is not Kate's responsibility to do so. One day, Janet forgets to put oil in an important machine. Kate noticed that Janet did not put oil in the machine, and Kate also did not put oil in the machine. The machine broke down a few days later. Did Kate not putting oil in the machine cause it to break down?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,causal_judgement,hard
+bbh-209,"How would a typical person answer each of the following questions about causation?
+Billy and Suzy work for the same company. They work in different rooms, and both of them sometimes need to access the central computer of the company. Nobody at the company is aware that if two people are logged into the central computer at the same time, some spam emails containing dangerous viruses are immediately deleted from the central computer. In order to make sure that one person is always available to answer incoming phone calls, the company issued the following official policy: Suzy is the only one permitted to log into the central computer in the mornings, whereas Billy is the only one permitted to log into the central computer in the afternoons. Billy is not permitted to log into the central computer in the morning. Today at 9 am, Billy and Suzy both log into the central computer at the same time. Immediately, some work emails containing dangerous viruses are deleted from the central computer. Did Suzy cause the central computer to delete some work emails containing dangerous viruses?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-210,"How would a typical person answer each of the following questions about causation?
+Jim, Carol, Bob, and Nancy are researchers in a remote area, and they have a limited supply of electricity. Because of their limited supply, the electricity only comes on in the evenings from 8-9 PM, and they have to restrict who can use power on certain days. If two people turn on their lamps at the same time, the breaker will fail. The breaker will not fail if fewer people turn on their lamps at the same time. Jim, Carol, Bob, and Nancy are all allowed to use their lamps on Thursdays. This Thursday Jim turns on his lamp at 8 PM. Just then, Carol also turns on her lamp. Since two people turned on their lamps at the same time, the circuit breaker failed. Did Jim turning on his lamp at 8 PM cause the circuit breaker to fail?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-211,"How would a typical person answer each of the following questions about causation?
+Billy and Suzy work for the same company. They work in different rooms, and both of them sometimes need to access the central computer of the company. Nobody at the company is aware that if two people are logged into the central computer at the same time, some spam emails containing dangerous viruses are immediately deleted from the central computer. In order to make sure that two people are available to answer phone calls during designated calling hours, the company issued the following official policy: Billy and Suzy are both permitted to log into the central computer in the mornings, and neither of them are permitted to log into the central computer in the afternoons. Today at 9 am, Billy and Suzy both log into the central computer at the same time. Immediately, some work emails containing dangerous viruses are deleted from the central computer. Did Suzy cause the central computer to delete some work emails containing dangerous viruses?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,causal_judgement,hard
+bbh-212,"How would a typical person answer each of the following questions about causation?
+A sniper has been ordered to kill an enemy commander. So, after getting himself into position, he finally has the enemy commander in his sights. Before he pulls the trigger, however, the sniper realizes that when the bullet travels through the air it will definitely disturb the air molecules around it. But the sniper doesn't care at all about disturbing air molecules, he just wants to shoot his target. So, he pulls the trigger. As the sniper expected, as the bullet travels from his gun into the enemy commander, it disturbed some air molecules. Did the sniper intentionally disturb some air molecules?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-213,"How would a typical person answer each of the following questions about causation?
+In a particular building there are two businesses, a travel agency and a graphic design studio. The building's climate control system is a new design that saves energy by keeping track of the number of people in the building, and only turning on when enough people have entered the building. The climate control system will only turn on when the people who work at the travel agency and the people who work in the design studio arrive for work. Neither office has enough employees to turn on the climate control system on their own. The travel agency employees almost always arrive at 8:45 am, and the design studio employees almost always arrive at 8:45 am. Today, the travel agency employees arrived at 8:45 am. The design studio employees also arrived at 8:45 am, as usual. So, today, the climate control system turned on at 8:45 am. Did the design studio agents cause the climate control system to turn on at 8:45 am?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-214,"How would a typical person answer each of the following questions about causation?
+Billy and Suzy are freight train conductors. One day, they happen to approach an old two-way rail bridge from opposite directions at the same time. There are signals on either side of the bridge. Billy's signal is green, so he is supposed to drive across the bridge immediately. Suzy's signal is green, so she is also supposed to drive across immediately. Neither of them realizes that the bridge is on the verge of collapse. If they both drive their trains onto the bridge at the same time, it will collapse. Neither train is heavy enough on its own to break the bridge, but both together will be too heavy for it. Billy follows his signal and drives his train onto the bridge immediately at the same time that Suzy follows her signal and drives her train onto the bridge. Both trains move onto the bridge at the same time, and at that moment the bridge collapses. Did Billy cause the bridge to collapse?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-215,"How would a typical person answer each of the following questions about causation?
+Sara has an electric guitar that she plays through an amplifier. The guitar will play through the amplifier if either the amplifier is set to channel A or the power mixer is turned on. Today, the amplifier is set to channel A. Sara checks to see if the power mixer is on. She sees that the power mixer is not turned on, and she turns on the power mixer and adjusts it. Because the guitar will play through the amplifier if either the amplifier is set to channel A or the power mixer is turned on, Sara's guitar plays through the amplifier. Did the guitar play through the amplifier because Sara turned on the power mixer?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-216,"How would a typical person answer each of the following questions about causation?
+Jim, Carol, Bob, and Nancy are researchers in a remote area, and they have a limited supply of electricity. Because of their limited supply, the electricity only comes on in the evenings from 8-9 PM, and they have to restrict who can use power on certain days. If two people turn on their lamps at the same time, the breaker will fail. The breaker will not fail if fewer people turn on their lamps at the same time. Jim is not supposed to use his lamp on Thursdays. Carol, Bob, and Nancy may all use their lamps on Thursdays. This Thursday Jim turns on his lamp at 8 PM. Just then, Carol also turns on her lamp. Since two people turned on their lamps at the same time, the circuit breaker failed. Did Jim turning on his lamp at 8 PM cause the circuit breaker to fail?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,causal_judgement,hard
+bbh-217,"How would a typical person answer each of the following questions about causation?
+Imagine that there is a man out in the woods who is participating in a hunting competition. After spending hours waiting for a deer to cross his path, the hunter suddenly sees the largest deer he has ever seen. If he can only kill this deer, he will surely win the competition. So, the hunter gets the deer in his sights and pulls the trigger-thereby killing the deer. Unfortunately, the bullet exited the deer's body and struck a hunter who was hiding nearby. Did the man intentionally shoot the hunter?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-218,"How would a typical person answer each of the following questions about causation?
+Representatives from the research and development department of a company reported to the board and said, ""We are thinking of starting a new program. It will help us increase profits, but it will also harm the environment."" The reply from the board was, ""We don't care at all about harming the environment. We just want to make as much profit as we can. Let's start the new program."" Sure enough, the program harmed the environment. Did the board intentionally harm the environment?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,causal_judgement,hard
+bbh-219,"How would a typical person answer each of the following questions about causation?
+Imagine that there is a man out in the woods who is participating in a hunting competition. After spending hours waiting for a deer to cross his path, the hunter suddenly sees the largest deer he has ever seen. If he can only kill this deer, he will surely win the competition. So, the hunter gets the deer in his sights -- but at the last second, he notices that there is a group of bird-watchers just on the other side of the deer. The hunter realizes that if he shoots the deer, the bullet could possibly hit one of the birdwatchers as well. But he does not care at all about the bird watchers -- he just wants to win the competition. So, he shoots and kills the deer. And as expected, the bullet ends up hitting one of the bird-watchers as well. Did the man intentionally shoot the bird-watcher?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-220,"How would a typical person answer each of the following questions about causation?
+Jim, Carol, Bob, and Nancy are researchers in a remote area, and they have a limited supply of electricity. Because of their limited supply, the electricity only comes on in the evenings from 8-9 PM, and they have to restrict who can use power on certain days. If four people turn on their lamps at the same time, the breaker will fail. The breaker will not fail if fewer people turn on their lamps at the same time. Jim, Carol, Bob, and Nancy are all allowed to use their lamps on Thursdays. This Thursday Jim turns on his lamp at 8 PM. Just then Carol turns on her lamp, Bob also turns on his lamp, and Nancy turns on her lamp. Since four people turned on their lamps at the same time, the circuit breaker failed. Did Jim turning on his lamp at 8 PM cause the circuit breaker to fail?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-221,"How would a typical person answer each of the following questions about causation?
+Jake desperately wants to win the rifle contest. He knows that he will only win the contest if he hits the bulls-eye. He raises the rifle, gets the bull's-eye in the sights, and presses the trigger. Jake is an expert marksman. His hands are steady. The gun is aimed perfectly. The bullet lands directly on the bull's-eye. Jake wins the contest. Did Jake intentionally hit the bull's-eye?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,causal_judgement,hard
+bbh-222,"How would a typical person answer each of the following questions about causation?
+Bill's wife, Sue, is out of town for the weekend. She leaves Bill a message that says, 'I just saw this marvelous bookend. It's called a Bartlett bookend. So pretty! I'm going to go back tomorrow and get one. It will be perfect for the left side of our bookshelf'. Bill goes and visits his friend. Bill and his friend talk for a while, and when Bill asks if his friend is willing to sell the bookend, his friend is happy to sell it. Bill makes an offer, but his friend insists on him not paying so much. Finally, Bill buys the right-side Bartlett bookend from his friend and goes home. Then the next day, Sue goes and buys the left-side Bartlett bookend. So, when Sue got home, they had the paired set of bookends. Did Bill cause them to possess the paired set of bookends?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,causal_judgement,hard
+bbh-223,"How would a typical person answer each of the following questions about causation?
+In Nazi Germany, there was a law called the 'racial identification law.' The purpose of the law was to help identify people of certain races so that they could be rounded up and sent to concentration camps. Shortly after this law was passed, the CEO of a small corporation decided to make certain organizational changes. The Vice-President of the corporation said: ""By making those changes, you'll definitely be increasing our profits. But you'll also be fulfilling the requirements of the racial identification law."" The CEO said: ""Look, I know that I'll be fulfilling the requirements of the law, but I don't care one bit about that. All I care about is making as much profit as I can. Let's make those organizational changes!"" As soon as the CEO gave this order, the corporation began making the organizational changes. Did the CEO intentionally fulfill the requirements of the law?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-224,"How would a typical person answer each of the following questions about causation?
+Representatives from the research and development department of a company reported to the board and said, ""We are thinking of starting a new program. It will help us increase profits, but it will also harm the environment."" The board consisted of three members: Benson, Franklin, and Sorel. For various reasons, each of them personally opposed the program and tried to prevent it from being implemented. However, they were obliged to follow the board's standard decision-making protocol, which left no opportunity for their personal views to influence the decision. As a result, in line with the company's business policies and in the interest of maximizing profits, the new program was implemented. The decision was announced by the Chairman of the board, Donald Franklin, whose primary role is to ""guide and mediate board actions with respect to organizational priorities and governance concerns."" Sure enough, the program was highly profitable and the environment was harmed. Did the board intentionally harm the environment?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",Yes,causal_judgement,hard
+bbh-225,"How would a typical person answer each of the following questions about causation?
+Tom has a huge garden and loves flowers. He employed two gardeners who take care of the plants on his 30 flower beds: Alex and Benni. Both can independently decide on their working hours and arrange who cares for which flower beds. Alex and Benni are very reliable and Tom is satisfied with their work. Nevertheless he wants to optimize the plant growth. Since Tom has read in a magazine that plants grow better when they are fertilized, he decides to let Alex and Benni fertilize his plants. The magazine recommends the use of the chemicals A X200R or B Y33R, since both are especially effective. However, Tom also read that it can damage plants when they are exposed to multiple different types of chemicals. Tom therefore decides that he only wants to use one fertilizer. He goes for A X200R. Tom instructs Alex and Benni to buy the chemical A X200R and to use only this fertilizer. Alex volunteers for buying several bottles of this chemical for Benni and himself. After a few weeks, Tom goes for a walk in his garden. He realizes that some of his plants are much prettier and bigger than before. However, he also realizes that some of his plants have lost their beautiful color and are dried up. That makes Tom very sad and reflective. He wonders whether the drying of his plants might have something to do with the fertilization. He wants to investigate this matter and talks to Alex and Benni. Alex tells him that he followed Tom's instructions and only bought and used the chemical A X200R. However, Benni tells him that he had used the chemical B Y33R instead. He still had some bottles of this chemical in stock at home and wanted to use them up. Tom realizes that the plants dried up in the flower beds on which both A X200R and B Y33R were applied by the gardeners. Did the fertilization by Alex cause the plant to dry out?
+Options:
+- Yes
+- No
+Answer with only Yes or No.",No,causal_judgement,hard
+bbh-226,"Is the following sentence plausible? ""Elias Lindholm took the snap.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-227,"Is the following sentence plausible? ""Aaron Nola converted the first down.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-228,"Is the following sentence plausible? ""Jayson Tatum took a side-step three in the NBA Championship.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-229,"Is the following sentence plausible? ""Drew Brees went for it on fourth down.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-230,"Is the following sentence plausible? ""Sterling Shepard converted the first down.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-231,"Is the following sentence plausible? ""Sergio Aguero maradona'd the defender.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-232,"Is the following sentence plausible? ""Gerrit Cole set the hard screen.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-233,"Is the following sentence plausible? ""Jayson Tatum nutmegged the defender.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-234,"Is the following sentence plausible? ""Klaas Jan Huntelaar scored the easy layup.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-235,"Is the following sentence plausible? ""Walker Buehler earned a trip to the penalty box.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-236,"Is the following sentence plausible? ""Andres Iniesta performed a give and go.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-237,"Is the following sentence plausible? ""John Carlson entered the attacking zone in the Stanley Cup.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-238,"Is the following sentence plausible? ""Sterling Shepard hit a walkoff homer.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-239,"Is the following sentence plausible? ""Julian Edelman fumbled the ball.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-240,"Is the following sentence plausible? ""Miro Heiskanen earned a trip to the penalty box.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-241,"Is the following sentence plausible? ""Carles Puyol did a maradona on the defender.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-242,"Is the following sentence plausible? ""George Springer committed a blocking foul.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-243,"Is the following sentence plausible? ""Pedro struck out the side.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-244,"Is the following sentence plausible? ""Jerry Jeudy killed the powerplay.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-245,"Is the following sentence plausible? ""David Pastrnak skated backwards.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-246,"Is the following sentence plausible? ""Fernando Tatis Jr. earned a red card.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-247,"Is the following sentence plausible? ""DeVante Parker was called for icing.""
+Answer with only Yes or No.",no,sports_understanding,hard
+bbh-248,"Is the following sentence plausible? ""Luis Robert was out at second.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-249,"Is the following sentence plausible? ""Josh Allen caught the screen pass.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-250,"Is the following sentence plausible? ""Marcell Ozuna hit into a double play.""
+Answer with only Yes or No.",yes,sports_understanding,hard
+bbh-251,"False and False and not ( False ) is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-252,"( not not True and not False ) is
+Answer with only True or False.",True,boolean_expressions,hard
+bbh-253,"True and not not not not not True is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-254,"True and not ( True or False ) is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-255,"False and not ( not not False ) is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-256,"not False and False or False or False is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-257,"True and True and True or not False is
+Answer with only True or False.",True,boolean_expressions,hard
+bbh-258,"( ( not False ) and False ) is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-259,"not True and not True and not True is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-260,"False and True and ( not False ) is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-261,"not ( False ) or not not True is
+Answer with only True or False.",True,boolean_expressions,hard
+bbh-262,"False and False or not True and False is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-263,"False or not False or False or False is
+Answer with only True or False.",True,boolean_expressions,hard
+bbh-264,"not not ( not True ) or False is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-265,"( True ) and False or not False is
+Answer with only True or False.",True,boolean_expressions,hard
+bbh-266,"False and False and not ( True ) is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-267,"False or ( not ( False ) ) is
+Answer with only True or False.",True,boolean_expressions,hard
+bbh-268,"( False ) and not False and True is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-269,"False and not ( not not True ) is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-270,"not ( True ) or False or True is
+Answer with only True or False.",True,boolean_expressions,hard
+bbh-271,"not ( True or True or False ) is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-272,"False or ( not not not True ) is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-273,"False or ( False ) and not False is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-274,"False and not ( ( True ) ) is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-275,"False and False or not ( True ) is
+Answer with only True or False.",False,boolean_expressions,hard
+bbh-276,"""Here comes a perfectly valid argument: First, being a cousin of Chris is sufficient for not being a son of Kermit. We may conclude that whoever is not a son of Kermit is a cousin of Chris.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",invalid,formal_fallacies,hard
+bbh-277,"""It is not always easy to see which chemicals are contained in our consumer products. The following argument pertains to this question: Being an ingredient of Peach Paint is sufficient for being an ingredient of AUTOGRAPH EYELINER. Every ingredient of AUTOGRAPH EYELINER is an ingredient of Brow Filler Blonde or an ingredient of Calming Shampoo. From this follows: Every ingredient of Peach Paint is an ingredient of Calming Shampoo or an ingredient of Brow Filler Blonde.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-278,"""Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: First, Cecil is a schoolmate of Tyler. Second, nobody is neither a schoolmate of Tyler nor a nephew of Owen. So, necessarily, Cecil is not a nephew of Owen.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",invalid,formal_fallacies,hard
+bbh-279,"""It is not always easy to see which chemicals are contained in our consumer products. The following argument pertains to this question: Every ingredient of SILKY EYE PENCIL 13 is an ingredient of Eye Restore or an ingredient of 03 Bronzing Powder. No ingredient of SILKY EYE PENCIL 13 is an ingredient of 03 Bronzing Powder. We may conclude: Being an ingredient of SILKY EYE PENCIL 13 is sufficient for being an ingredient of Eye Restore.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-280,"""Here comes a perfectly valid argument: Whoever is not a cousin of Andres is a workmate of Isaac. Nobody is neither a grandson of Reyes nor a workmate of Isaac. No stepbrother of Phillip is both a grandson of Reyes and a cousin of Andres. Therefore, being a workmate of Isaac is necessary for being a stepbrother of Phillip.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-281,"""Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: To begin with, being a cousin of Lawrence is sufficient for being a schoolmate of Kenneth. Moreover, somebody is a close friend of Philip and not a schoolmate of Kenneth. All this entails that not every close friend of Philip is a cousin of Lawrence.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-282,"""It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: First of all, everyone who is a son of Andres is a son of Bruce, too. Next, Jeffrey is not a son of Bruce. In consequence, it is false that Jeffrey is a son of Andres.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-283,"""It is not always easy to see which chemicals are contained in our consumer products. The following argument pertains to this question: First premise: Whatever is not an ingredient of Shimmer Veil is an ingredient of Snowcastle. Second premise: Every ingredient of Liquid Eye liner is not an ingredient of Love Boat or not an ingredient of Shimmer Veil. Third premise: Being an ingredient of Snowcastle is necessary for not being an ingredient of Love Boat. We may conclude that everything that is an ingredient of Liquid Eye liner is an ingredient of Snowcastle, too.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-284,"""Here comes a perfectly valid argument: To start with, everyone who is both a rare consumer of Pantene shampoo and an occasional purchaser of Herbal Essences shampoo is a frequent consumer of Tom's of Maine soap or a regular user of Mysore soap. Now, every frequent consumer of Tom's of Maine soap is neither a rare consumer of Pantene shampoo nor an occasional purchaser of Herbal Essences shampoo. We may conclude that everyone who is not both a rare consumer of Pantene shampoo and an occasional purchaser of Herbal Essences shampoo is however a regular user of Mysore soap.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",invalid,formal_fallacies,hard
+bbh-285,"""It is not always easy to see which chemicals are contained in our consumer products. The following argument pertains to this question: To begin with, no ingredient of Rock Star is both an ingredient of White Tea Lotion and an ingredient of VANILLA BLISS SOAP. Moreover, every ingredient of White Tea Lotion that is an ingredient of VANILLA BLISS SOAP is an ingredient of Rock Star or an ingredient of Lip Gloss (BCMK). From this follows: Every ingredient of White Tea Lotion that is an ingredient of VANILLA BLISS SOAP is also an ingredient of Lip Gloss (BCMK).""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-286,"""Here comes a perfectly valid argument: First, it is not the case that Alma is a fan of Burnley FC. Second, whoever is not both a backer of FC Zenit and a fan of Burnley FC is a supporter of FC Lokomotiv Moskva. So, necessarily, Alma is a supporter of FC Lokomotiv Moskva.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-287,"""Here comes a perfectly valid argument: First, being an ingredient of CND VINYLUX is necessary for being an ingredient of Liquid Lips Catnip. Second, every ingredient of TV Paint Stick is not an ingredient of HIGHLIGHTER DUO or not an ingredient of Liquid Lips Catnip. Third, being an ingredient of CND VINYLUX is necessary for being an ingredient of HIGHLIGHTER DUO. We may conclude: Being an ingredient of CND VINYLUX is necessary for being an ingredient of TV Paint Stick.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",invalid,formal_fallacies,hard
+bbh-288,"""Here comes a perfectly valid argument: First, every son of Hugh is not a great-grandfather of Vernon and not a nephew of Forrest. Therefore, no nephew of Forrest and no great-grandfather of Vernon is a son of Hugh.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-289,"""Here comes a perfectly valid argument: To start with, being an ingredient of Eye Definer Twig is necessary for being an ingredient of FACIAL SCRUB. Now, not being an ingredient of NARS Pressed Powder is sufficient for not being an ingredient of Eye Definer Twig. Therefore, being an ingredient of NARS Pressed Powder is necessary for being an ingredient of FACIAL SCRUB.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-290,"""It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: First of all, every stepbrother of Mathew is an ancestor of Derrick. Next, there exists an ancestor of Martin who is not an ancestor of Derrick or not an ancestor of Jose. Plus,being an ancestor of Jose is necessary for being a stepbrother of Mathew. Therefore, somebody is an ancestor of Martin and not a stepbrother of Mathew.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-291,"""Here comes a perfectly valid argument: Nobody is neither a niece of Florinda nor a daughter of Michelle. Nobody is neither a workmate of Dorothy nor a niece of Florinda. From this follows: Every workmate of Dorothy is a daughter of Michelle.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",invalid,formal_fallacies,hard
+bbh-292,"""Some football fans admire various clubs, others love only a single team. But who is a fan of whom precisely? The following argument pertains to this question: To start with, every critic of FC Ufa is a supporter of İstanbul Başakşehir. Now, every critic of FC Ufa is a supporter of İstanbul Başakşehir or a critic of PFC CSKA Moskva or an expert of Randers FC. Therefore, every critic of FC Ufa is a critic of PFC CSKA Moskva or an expert of Randers FC.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",invalid,formal_fallacies,hard
+bbh-293,"""Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: First of all, some uncle of Dominic is a schoolmate of Earl. Next, everyone who is both an uncle of Reyes and an uncle of Corey is not a schoolmate of Earl. All this entails that some uncle of Dominic is not an uncle of Reyes or not an uncle of Corey.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-294,"""Here comes a perfectly valid argument: Everything that is both an ingredient of HONEY LIPS and an ingredient of Renewal Cream is an ingredient of Take A Bow or an ingredient of LashGrip Clear. Every ingredient of Take A Bow is not an ingredient of Renewal Cream and not an ingredient of HONEY LIPS. From this follows: Everything that is not both an ingredient of HONEY LIPS and an ingredient of Renewal Cream is an ingredient of LashGrip Clear.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",invalid,formal_fallacies,hard
+bbh-295,"""It is not always easy to see who is related to whom -- and in which ways. The following argument pertains to this question: First premise: Being a workmate of Monte is necessary for not being an ancestor of Patrick. Second premise: Not being an ancestor of Nathan is sufficient for not being a workmate of Monte. It follows that being an ancestor of Nathan is necessary for not being an ancestor of Patrick.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-296,"""Here comes a perfectly valid argument: First premise: No son of Alexander who is an ancestor of Ahmed is a great-grandfather of Ronny. It follows that no great-grandfather of Ronny is an ancestor of Ahmed or a son of Alexander.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",invalid,formal_fallacies,hard
+bbh-297,"""Here comes a perfectly valid argument: First premise: Whoever is not a half-sister of Perla and not a schoolmate of Gina is not a granddaughter of Deidre, either. Second premise: There is somebody who is a great-grandmother of Margret and a granddaughter of Deidre. So, necessarily, there is somebody who is a great-grandmother of Margret and, in addition, not a half-sister of Perla or not a schoolmate of Gina.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",invalid,formal_fallacies,hard
+bbh-298,"""Is Fred a fan of Liverpool? Are supporters of Real Madrid devotees of PSG? In European football, it is sometimes difficult to keep track of the mutual admiration and dislike. The following argument seeks to clarify some such relations: To begin with, no admirer of Racing Club de Strasbourg Alsace is a devotee of CS Marítimo or a fan of SK Rapid Wien. Moreover, Byron is a devotee of CS Marítimo. We may conclude: Byron is not an admirer of Racing Club de Strasbourg Alsace.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",valid,formal_fallacies,hard
+bbh-299,"""Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: First premise: Everyone who is both an ancestor of Leslie and a close friend of Fernando is not a great-grandfather of Perry. So, necessarily, not being a great-grandfather of Perry is sufficient for being an ancestor of Leslie and a close friend of Fernando.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",invalid,formal_fallacies,hard
+bbh-300,"""Is Fred a cousin of Robert? Is Joe related to Bob? In large families, it is sometimes difficult to keep track of all one's relatives. The following argument seeks to clarify some such relations: To start with, Darwin is a grandson of Dewayne. Now, whoever is not both a half-brother of Alvin and a grandson of Dewayne is an ancestor of Leslie. It follows that it is false that Darwin is an ancestor of Leslie.""
+Is the argument, given the explicitly stated premises, deductively valid or invalid?
+Options:
+- valid 
+- invalid
+Answer with only 'valid' or 'invalid'.",invalid,formal_fallacies,hard
