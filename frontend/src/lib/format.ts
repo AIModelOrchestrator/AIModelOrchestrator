@@ -64,6 +64,7 @@ export const PROVIDER_NAMES: Record<string, string> = {
   gemini: "Google Gemini",
   openrouter: "OpenRouter",
   groq: "Groq",
+  ollama_cloud: "Ollama Cloud",
   ollama: "Ollama (local)",
   openai: "OpenAI",
   anthropic: "Anthropic",

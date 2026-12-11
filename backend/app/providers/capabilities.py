@@ -38,7 +38,7 @@ def image_support(provider: str, model_id: str) -> str:
         if _any(mid, ("llama-4", "qwen2.5-vl", "qwen2-vl")):
             return "yes"
         return "no" if _any(mid, ("llama-3.1", "llama-3.3", "llama3-", "gemma2", "mixtral", "whisper")) else "unknown"
-    if provider == "ollama":
+    if provider in ("ollama", "ollama_cloud"):
         return "yes" if _any(mid, ("llava", "bakllava", "minicpm-v", "moondream", "gemma3", "qwen2.5vl",
                                     "llama4", "mistral-small3")) else "unknown"
     return "unknown"

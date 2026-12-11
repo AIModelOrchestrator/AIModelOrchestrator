@@ -36,10 +36,12 @@ PROVIDER_INFO = {
             "note": "Create a key in the xAI console."},
     "together": {"label": "Together AI", "key_url": "https://api.together.xyz/settings/api-keys",
                  "note": "Create a key in Together settings. Hosts many open models."},
+    "ollama_cloud": {"label": "Ollama Cloud", "key_url": "https://ollama.com/settings/keys",
+                     "note": "Free account, nothing to install. The free plan covers only some models and a small amount of usage; prompts are processed on Ollama's servers."},
     "ollama": {"label": "Ollama (local)", "key_url": "https://ollama.com/download",
-               "note": "No key. Install Ollama on the server's computer and run `ollama serve`."},
+               "note": "No key. Only if whoever runs this server has Ollama installed and running (`ollama serve`)."},
 }
-KEY_PROVIDERS = ("gemini", "groq", "openrouter", "openai", "anthropic", "mistral", "deepseek", "xai", "together")  # providers that take a user-supplied key
+KEY_PROVIDERS = ("gemini", "groq", "openrouter", "openai", "anthropic", "mistral", "deepseek", "xai", "together", "ollama_cloud")  # providers that take a user-supplied key
 _BAD_KEY = re.compile(r"\b(401|403)\b|api key not valid|invalid api key|unauthori[sz]ed|invalid_api_key|"
                       r"incorrect api key|permission denied|authentication", re.IGNORECASE)
 

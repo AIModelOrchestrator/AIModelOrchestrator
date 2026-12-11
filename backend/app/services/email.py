@@ -2,6 +2,7 @@
 import asyncio
 import smtplib
 from email.message import EmailMessage
+
 from app.core.config import get_settings
 
 

@@ -130,7 +130,7 @@ export function KeysSection({ onModelsChanged }: { onModelsChanged: () => void }
     >
       {error && <Notice tone="err">{error}</Notice>}
       {report && <Notice tone="ok">{report}</Notice>}
-      {none && <Notice tone="warn">No keys yet. Pick a provider below, follow its “Get a key” link, and paste the key here. Gemini and Groq have free tiers.</Notice>}
+      {none && <Notice tone="warn">No keys yet. Pick a provider below, follow its “Get a key” link, and paste the key here. Gemini, Groq, OpenRouter (its “:free” models) and Ollama Cloud all have free tiers with usage limits. Nothing needs to be installed.</Notice>}
       <ul className="divide-y divide-line">
         {rows?.map((r) => (
           <KeyRowView key={r.provider} row={r} onChanged={() => { load(); onModelsChanged(); }} />

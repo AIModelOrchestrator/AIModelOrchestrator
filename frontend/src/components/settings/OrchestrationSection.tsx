@@ -8,7 +8,7 @@ import { Section } from "../Section";
 import { Button, Field, Group, inputClass, Notice } from "../ui";
 import { AuditTable, TierWarnings } from "./TierAudit";
 
-const PROVIDERS = ["gemini", "openrouter", "groq", "openai", "anthropic", "mistral", "deepseek", "xai", "together", "ollama"];
+const PROVIDERS = ["gemini", "openrouter", "groq", "ollama_cloud", "openai", "anthropic", "mistral", "deepseek", "xai", "together", "ollama"];
 
 const numOrNull = (v: string) => (v.trim() === "" ? null : Number(v));
 

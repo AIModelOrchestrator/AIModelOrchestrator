@@ -12,7 +12,7 @@ from app.orchestration.strategies import all_strategies
 from app.orchestration.types import Outcome
 
 PROVIDER_SEED = [("gemini", "Google Gemini", False), ("openrouter", "OpenRouter", False),
-                 ("groq", "Groq", False), ("openai", "OpenAI", False), ("anthropic", "Anthropic (Claude)", False),
+                 ("groq", "Groq", False), ("ollama_cloud", "Ollama Cloud", False), ("openai", "OpenAI", False), ("anthropic", "Anthropic (Claude)", False),
                  ("mistral", "Mistral", False), ("deepseek", "DeepSeek", False), ("xai", "xAI (Grok)", False),
                  ("together", "Together AI", False), ("ollama", "Ollama (local)", True)]
 

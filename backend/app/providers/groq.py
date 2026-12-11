@@ -3,6 +3,7 @@ from collections.abc import AsyncIterator
 
 import groq as groq_sdk
 
+from app.core.redaction import redact
 from app.providers._http import openai_user_content
 from app.providers.base import (
     CallStatus,
@@ -14,6 +15,16 @@ from app.providers.base import (
     StreamChunk,
     Usage,
 )
+
+# Groq's model list also holds speech-to-text, text-to-speech and safety-classifier models. They cannot
+# answer a chat message (some even demand terms acceptance first), so keep them out of the model pickers.
+# This is a name-based guess: Groq's list gives no "type" field to check.
+_NOT_CHAT = ("whisper", "orpheus", "tts", "guard")
+
+
+def is_chat_model(model_id: str) -> bool:
+    mid = model_id.lower()
+    return not any(token in mid for token in _NOT_CHAT)
 
 
 def _map_error(e: Exception) -> ProviderError:
@@ -28,7 +39,10 @@ def _map_error(e: Exception) -> ProviderError:
     if isinstance(e, groq_sdk.InternalServerError):
         return ProviderError(CallStatus.ERROR, "groq: server error", retryable=True)
     if isinstance(e, groq_sdk.APIStatusError):
-        return ProviderError(CallStatus.ERROR, f"groq: request rejected (HTTP {e.status_code})")
+        # Groq explains why it rejected a request (unknown or retired model, not a chat model, bad
+        # parameter). Show that reason, redacted and shortened, so the user can act on it.
+        reason = redact(str(getattr(e, "message", "") or ""))[:200]
+        return ProviderError(CallStatus.ERROR, f"groq: request rejected (HTTP {e.status_code}) {reason}".strip())
     return ProviderError(CallStatus.ERROR, f"groq: {type(e).__name__}")
 
 
@@ -101,7 +115,7 @@ class GroqProvider(Provider):
         except Exception as e:
             raise _map_error(e) from e
         return [ProviderModel(self.name, m.id, m.id, getattr(m, "context_window", None))
-                for m in resp.data]
+                for m in resp.data if is_chat_model(m.id)]
 
     async def health_check(self) -> HealthStatus:
         if not self.is_configured():

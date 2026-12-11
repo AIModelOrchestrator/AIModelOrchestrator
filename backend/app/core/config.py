@@ -17,6 +17,7 @@ class Settings(BaseSettings):
     openrouter_base_url: str = "https://openrouter.ai/api/v1"
     groq_api_key: SecretStr | None = None
     ollama_base_url: str = "http://localhost:11434"
+    ollama_cloud_base_url: str = "https://ollama.com"  # hosted API; users add a key, they cannot change this
 
     # Accounts and key storage
     app_encryption_key: SecretStr | None = None  # Fernet key. If unset, one is generated in data_dir.

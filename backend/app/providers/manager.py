@@ -4,7 +4,7 @@ from app.providers.anthropic import AnthropicProvider
 from app.providers.base import Provider
 from app.providers.gemini import GeminiProvider
 from app.providers.groq import GroqProvider
-from app.providers.ollama import OllamaProvider
+from app.providers.ollama import OllamaCloudProvider, OllamaProvider
 from app.providers.openai_compat import SPECS, OpenAICompatProvider
 from app.providers.openrouter import OpenRouterProvider
 
@@ -23,6 +23,7 @@ class ProviderManager:
             "openrouter": OpenRouterProvider(secret(s.openrouter_api_key), s.openrouter_base_url),
             "groq": GroqProvider(secret(s.groq_api_key)),
             "ollama": OllamaProvider(s.ollama_base_url),
+            "ollama_cloud": OllamaCloudProvider(None, s.ollama_cloud_base_url),  # keys are per user
         }
         for p in providers.values():
             p.max_retries = s.provider_max_retries
@@ -41,6 +42,7 @@ class ProviderManager:
             "gemini": GeminiProvider(pick("gemini", s.gemini_api_key)),
             "openrouter": OpenRouterProvider(pick("openrouter", s.openrouter_api_key), s.openrouter_base_url),
             "groq": GroqProvider(pick("groq", s.groq_api_key)),
+            "ollama_cloud": OllamaCloudProvider(keys.get("ollama_cloud"), s.ollama_cloud_base_url),
             "anthropic": AnthropicProvider(keys.get("anthropic")),
         }
         for spec in SPECS.values():  # OpenAI, Mistral, DeepSeek, xAI, Together: per-user keys only
